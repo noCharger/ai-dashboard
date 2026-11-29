@@ -1,14 +1,14 @@
 {
-  "generated": "2026-11-29T15:20:19Z",
+  "generated": "2026-11-29T17:15:36Z",
   "models": {
     "trending": [
       {
         "rank": 1,
         "name": "thinkingmachines/Inkling-2-Mini",
         "org": "thinkingmachines",
-        "trending_score": 747,
+        "trending_score": 730.5,
         "downloads": 211843,
-        "likes": 6689,
+        "likes": 6701,
         "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
         "tags": [
           "transformers",
@@ -21,28 +21,11 @@
       },
       {
         "rank": 2,
-        "name": "unsloth/Inkling-2-Mini-GGUF",
-        "org": "unsloth",
-        "trending_score": 659,
-        "downloads": 3926671,
-        "likes": 1718,
-        "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
-        "tags": [
-          "gguf",
-          "conversational",
-          "image-text-to-text",
-          "moe",
-          "unsloth"
-        ],
-        "rank_change": null
-      },
-      {
-        "rank": 3,
         "name": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
         "org": "prism-ml",
-        "trending_score": 656,
+        "trending_score": 668,
         "downloads": 554366,
-        "likes": 792,
+        "likes": 805,
         "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
         "tags": [
           "llama.cpp",
@@ -54,12 +37,29 @@
         "rank_change": null
       },
       {
+        "rank": 3,
+        "name": "unsloth/Inkling-2-Mini-GGUF",
+        "org": "unsloth",
+        "trending_score": 645,
+        "downloads": 3926671,
+        "likes": 1723,
+        "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+        "tags": [
+          "gguf",
+          "conversational",
+          "image-text-to-text",
+          "moe",
+          "unsloth"
+        ],
+        "rank_change": null
+      },
+      {
         "rank": 4,
         "name": "SulphurAI/Sulphur-3",
         "org": "SulphurAI",
         "trending_score": 527,
         "downloads": 888085,
-        "likes": 1483,
+        "likes": 1488,
         "url": "https://huggingface.co/SulphurAI/Sulphur-3",
         "tags": [
           "minimax-h3",
@@ -72,18 +72,18 @@
       },
       {
         "rank": 5,
-        "name": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
-        "org": "AtomicChat",
-        "trending_score": 343.7,
-        "downloads": 1470331,
-        "likes": 1121,
-        "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+        "name": "Lightricks/LTX-2.5",
+        "org": "Lightricks",
+        "trending_score": 339,
+        "downloads": 3063511,
+        "likes": 13927,
+        "url": "https://huggingface.co/Lightricks/LTX-2.5",
         "tags": [
-          "gguf",
-          "llama.cpp",
-          "inkling2",
-          "uncensored",
-          "lora"
+          "diffusion-single-file",
+          "image-to-video",
+          "text-to-video",
+          "video-to-video",
+          "image-text-to-video"
         ],
         "rank_change": null
       }
@@ -311,7 +311,7 @@
         "name": "elementalsouls/Claude-BugHunter",
         "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identi",
         "url": "https://github.com/elementalsouls/Claude-BugHunter",
-        "stars": 28061,
+        "stars": 28189,
         "stars_delta": 1219,
         "language": "Python",
         "language_color": "#3572A5"
@@ -321,7 +321,7 @@
         "name": "obra/superpowers",
         "description": "An agentic skills framework & software development methodology that works.",
         "url": "https://github.com/obra/superpowers",
-        "stars": 329596,
+        "stars": 329658,
         "stars_delta": 825,
         "language": "Shell",
         "language_color": "#89e051"
@@ -331,7 +331,7 @@
         "name": "HKUDS/CLI-Anything",
         "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub:https://clianything.cc/",
         "url": "https://github.com/HKUDS/CLI-Anything",
-        "stars": 67943,
+        "stars": 67992,
         "stars_delta": 617,
         "language": "Python",
         "language_color": "#3572A5"
@@ -341,7 +341,7 @@
         "name": "jingyaogong/minimind",
         "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
         "url": "https://github.com/jingyaogong/minimind",
-        "stars": 72846,
+        "stars": 72886,
         "stars_delta": 355,
         "language": "Python",
         "language_color": "#3572A5"
@@ -351,7 +351,7 @@
         "name": "cursor/plugins",
         "description": "Cursor plugin specification and official plugins",
         "url": "https://github.com/cursor/plugins",
-        "stars": 20293,
+        "stars": 20315,
         "stars_delta": 177,
         "language": "TypeScript",
         "language_color": "#3178c6"
@@ -363,7 +363,7 @@
         "name": "backnotprop/plannotator",
         "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
         "url": "https://github.com/backnotprop/plannotator",
-        "stars": 15641,
+        "stars": 15661,
         "stars_delta": 1487,
         "language": "TypeScript",
         "language_color": "#3178c6"
@@ -373,7 +373,7 @@
         "name": "google-labs-code/stitch-skills",
         "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude C",
         "url": "https://github.com/google-labs-code/stitch-skills",
-        "stars": 14121,
+        "stars": 14177,
         "stars_delta": 2587,
         "language": "TypeScript",
         "language_color": "#3178c6"
@@ -383,7 +383,7 @@
         "name": "GoogleChrome/modern-web-guidance-src",
         "description": "Keep your coding agent up to date with the latest web best practices",
         "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
-        "stars": 11712,
+        "stars": 11723,
         "stars_delta": 1866,
         "language": "TypeScript",
         "language_color": "#3178c6"
@@ -393,7 +393,7 @@
         "name": "n8n-io/nod",
         "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By ",
         "url": "https://github.com/n8n-io/nod",
-        "stars": 5115,
+        "stars": 5157,
         "stars_delta": 1695,
         "language": "TypeScript",
         "language_color": "#3178c6"
@@ -403,7 +403,7 @@
         "name": "alibaba/open-code-review",
         "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE,",
         "url": "https://github.com/alibaba/open-code-review",
-        "stars": 57177,
+        "stars": 57196,
         "stars_delta": 2117,
         "language": "Go",
         "language_color": "#00ADD8"
@@ -415,7 +415,7 @@
         "name": "Nutlope/hallmark",
         "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
         "url": "https://github.com/Nutlope/hallmark",
-        "stars": 62779,
+        "stars": 62825,
         "stars_delta": 22657,
         "language": "CSS",
         "language_color": "#663399"
@@ -425,7 +425,7 @@
         "name": "cloudflare/security-audit-skill",
         "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
         "url": "https://github.com/cloudflare/security-audit-skill",
-        "stars": 79904,
+        "stars": 79961,
         "stars_delta": 28876,
         "language": "JavaScript",
         "language_color": "#f1e05a"
@@ -435,7 +435,7 @@
         "name": "milind-soni/OpenMausBot",
         "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
         "url": "https://github.com/milind-soni/OpenMausBot",
-        "stars": 28982,
+        "stars": 29012,
         "stars_delta": 23013,
         "language": "TypeScript",
         "language_color": "#3178c6"
@@ -445,7 +445,7 @@
         "name": "pingdotgg/t3code",
         "description": "The best way to control Claude Code, Codex and more from any computer or phone",
         "url": "https://github.com/pingdotgg/t3code",
-        "stars": 83538,
+        "stars": 83635,
         "stars_delta": 52086,
         "language": "TypeScript",
         "language_color": "#3178c6"
@@ -455,7 +455,7 @@
         "name": "anthropics/skills",
         "description": "Public repository for Agent Skills",
         "url": "https://github.com/anthropics/skills",
-        "stars": 202177,
+        "stars": 202214,
         "stars_delta": 17984,
         "language": "Python",
         "language_color": "#3572A5"
@@ -531,7 +531,7 @@
         ],
         "url": "https://huggingface.co/papers/2604.05018",
         "categories": [],
-        "upvotes": 21,
+        "upvotes": 22,
         "published": "2026-04-05",
         "github_repo": "https://github.com/google-research/paper-orchestra",
         "github_stars": 6814
@@ -553,21 +553,6 @@
       },
       {
         "rank": 3,
-        "title": "InCoder-32B: Code Foundation Model for Industrial Scenarios",
-        "authors": [
-          "Jian Yang",
-          "Wei Zhang",
-          "Jiajun Wu"
-        ],
-        "url": "https://huggingface.co/papers/2603.16790",
-        "categories": [],
-        "upvotes": 171,
-        "published": "2026-03-17",
-        "github_repo": "https://github.com/CSJianYang/Industrial-Coder",
-        "github_stars": 925
-      },
-      {
-        "rank": 4,
         "title": "TradingAgents: Multi-Agents LLM Financial Trading Framework",
         "authors": [
           "Yijia Xiao",
@@ -582,7 +567,7 @@
         "github_stars": 124092
       },
       {
-        "rank": 5,
+        "rank": 4,
         "title": "OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
         "authors": [
           "Hui Shen",
@@ -595,6 +580,21 @@
         "published": "2026-11-24",
         "github_repo": "https://github.com/OS-Copilot/OS-Omni",
         "github_stars": 111
+      },
+      {
+        "rank": 5,
+        "title": "Unlimited OCR Works",
+        "authors": [
+          "Youyang Yin",
+          "Huanhuan Liu",
+          "YY"
+        ],
+        "url": "https://huggingface.co/papers/2606.23050",
+        "categories": [],
+        "upvotes": 113,
+        "published": "2026-06-21",
+        "github_repo": "https://github.com/baidu/Unlimited-OCR",
+        "github_stars": 32937
       }
     ],
     "arxiv_recent": [
@@ -683,46 +683,46 @@
         "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
         "discussion_url": "https://news.ycombinator.com/item?id=50686688",
         "site": "github.com",
-        "points": 307,
-        "comments": 138,
+        "points": 432,
+        "comments": 212,
         "author": "bloopernova",
-        "age": "4h ago"
+        "age": "6h ago"
       },
       {
         "rank": 2,
-        "id": 50687448,
-        "title": "Borland's DOS compilers, rebuilt from their own binaries",
-        "url": "https://github.com/abedegno/borland-reborn",
-        "discussion_url": "https://news.ycombinator.com/item?id=50687448",
-        "site": "github.com",
-        "points": 61,
-        "comments": 13,
-        "author": "frostbyte7",
-        "age": "2h ago"
-      },
-      {
-        "rank": 3,
-        "id": 50678153,
-        "title": "Disk Utility needs loving care and attention",
-        "url": "https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50678153",
-        "site": "eclecticlight.co",
-        "points": 67,
-        "comments": 24,
-        "author": "zdw",
-        "age": "1d ago"
-      },
-      {
-        "rank": 4,
         "id": 50687538,
         "title": "Your family should have a shared two-factor authentication code",
         "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
         "discussion_url": "https://news.ycombinator.com/item?id=50687538",
         "site": "shkspr.mobi",
-        "points": 26,
-        "comments": 8,
+        "points": 153,
+        "comments": 57,
         "author": "robin_reala",
-        "age": "2h ago"
+        "age": "4h ago"
+      },
+      {
+        "rank": 3,
+        "id": 50688934,
+        "title": "Perplexity and Cloudflare Decision Models Carry China Bias",
+        "url": "https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias",
+        "discussion_url": "https://news.ycombinator.com/item?id=50688934",
+        "site": "hirundo.io",
+        "points": 51,
+        "comments": 37,
+        "author": "mishana4life",
+        "age": "1h ago"
+      },
+      {
+        "rank": 4,
+        "id": 50687448,
+        "title": "Borland's DOS compilers, rebuilt from their own binaries",
+        "url": "https://github.com/abedegno/borland-reborn",
+        "discussion_url": "https://news.ycombinator.com/item?id=50687448",
+        "site": "github.com",
+        "points": 112,
+        "comments": 35,
+        "author": "frostbyte7",
+        "age": "4h ago"
       },
       {
         "rank": 5,
@@ -731,10 +731,10 @@
         "url": "https://twitter.com/complex_maths/status/2126864616538165581",
         "discussion_url": "https://news.ycombinator.com/item?id=50687973",
         "site": "twitter.com",
-        "points": 180,
-        "comments": 112,
+        "points": 437,
+        "comments": 263,
         "author": "tarr11",
-        "age": "1h ago"
+        "age": "3h ago"
       }
     ],
     "ask": [
@@ -746,9 +746,9 @@
         "discussion_url": "https://news.ycombinator.com/item?id=50630809",
         "site": "news.ycombinator.com",
         "points": 478,
-        "comments": 363,
+        "comments": 364,
         "author": "weli",
-        "age": "4d ago"
+        "age": "5d ago"
       },
       {
         "rank": 2,
@@ -757,7 +757,7 @@
         "url": "https://news.ycombinator.com/item?id=50655664",
         "discussion_url": "https://news.ycombinator.com/item?id=50655664",
         "site": "news.ycombinator.com",
-        "points": 723,
+        "points": 724,
         "comments": 158,
         "author": "ericmay",
         "age": "3d ago"
@@ -782,83 +782,83 @@
         "discussion_url": "https://news.ycombinator.com/item?id=50684981",
         "site": "news.ycombinator.com",
         "points": 7,
-        "comments": 11,
+        "comments": 12,
         "author": "avilay",
-        "age": "10h ago"
+        "age": "12h ago"
       },
       {
         "rank": 5,
-        "id": 50684017,
-        "title": "Ask HN: Is ChatGPT output format for chats purposely nerfed?",
-        "url": "https://news.ycombinator.com/item?id=50684017",
-        "discussion_url": "https://news.ycombinator.com/item?id=50684017",
+        "id": 50678283,
+        "title": "Ask HN: Who is still worried about copyright issues with AI generated code?",
+        "url": "https://news.ycombinator.com/item?id=50678283",
+        "discussion_url": "https://news.ycombinator.com/item?id=50678283",
         "site": "news.ycombinator.com",
-        "points": 2,
-        "comments": 10,
-        "author": "MrCoffee7",
-        "age": "14h ago"
+        "points": 5,
+        "comments": 5,
+        "author": "sonjaqql",
+        "age": "1d ago"
       }
     ],
     "show": [
       {
         "rank": 1,
-        "id": 50688015,
-        "title": "Show HN: A free online PDF editor that runs in the browser",
-        "url": "https://pdfbop.com/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50688015",
-        "site": "pdfbop.com",
-        "points": 10,
-        "comments": 2,
-        "author": "ulicaki8991",
-        "age": "1h ago"
-      },
-      {
-        "rank": 2,
         "id": 50681616,
         "title": "Show HN: I made a tiny live replica of SFO",
         "url": "https://tinysfo.com/",
         "discussion_url": "https://news.ycombinator.com/item?id=50681616",
         "site": "tinysfo.com",
-        "points": 513,
-        "comments": 156,
+        "points": 534,
+        "comments": 159,
         "author": "eiiot",
-        "age": "19h ago"
+        "age": "20h ago"
+      },
+      {
+        "rank": 2,
+        "id": 50689615,
+        "title": "Show HN: I hid an easter egg on my homepage",
+        "url": "https://david.alvarezrosa.com",
+        "discussion_url": "https://news.ycombinator.com/item?id=50689615",
+        "site": "david.alvarezrosa.com",
+        "points": 5,
+        "comments": 0,
+        "author": "dalvrosa",
+        "age": "30m ago"
       },
       {
         "rank": 3,
+        "id": 50670940,
+        "title": "Show HN: ClawdTime, a CUA agent for long tasks that FaceTimes you when stuck",
+        "url": "https://www.clawdtime.com/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50670940",
+        "site": "clawdtime.com",
+        "points": 10,
+        "comments": 7,
+        "author": "garygao",
+        "age": "1d ago"
+      },
+      {
+        "rank": 4,
         "id": 50685105,
         "title": "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
         "url": "https://github.com/petabyt/clanker-rkqemu",
         "discussion_url": "https://news.ycombinator.com/item?id=50685105",
         "site": "github.com",
-        "points": 49,
-        "comments": 18,
+        "points": 51,
+        "comments": 25,
         "author": "petabyt",
-        "age": "10h ago"
-      },
-      {
-        "rank": 4,
-        "id": 50687994,
-        "title": "Show HN: vibe-a-palooza: An Aggregator for Apps",
-        "url": "https://looz.togoder.click/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50687994",
-        "site": "looz.togoder.click",
-        "points": 2,
-        "comments": 0,
-        "author": "tanevanwifferen",
-        "age": "1h ago"
+        "age": "12h ago"
       },
       {
         "rank": 5,
-        "id": 50682132,
-        "title": "Show HN: Archive95, an independent archive of the early web",
-        "url": "https://archive95.net/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50682132",
-        "site": "archive95.net",
-        "points": 131,
-        "comments": 17,
-        "author": "WumboSpasm",
-        "age": "18h ago"
+        "id": 50688015,
+        "title": "Show HN: A free online PDF editor that runs in the browser",
+        "url": "https://pdfbop.com/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50688015",
+        "site": "pdfbop.com",
+        "points": 25,
+        "comments": 21,
+        "author": "ulicaki8991",
+        "age": "3h ago"
       }
     ]
   }
