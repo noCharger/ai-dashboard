@@ -1,20 +1,20 @@
 {
-  "generated": "2026-12-02T05:07:25Z",
+  "generated": "2026-12-03T05:48:06Z",
   "models": {
     "trending": [
       {
         "rank": 1,
-        "name": "thinkingmachines/Inkling-2-Mini",
-        "org": "thinkingmachines",
-        "trending_score": 982,
-        "downloads": 264829,
-        "likes": 7174,
-        "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+        "name": "Amazon-FMR/Ergo",
+        "org": "Amazon-FMR",
+        "trending_score": 1472,
+        "downloads": 3035,
+        "likes": 1713,
+        "url": "https://huggingface.co/Amazon-FMR/Ergo",
         "tags": [
           "transformers",
           "safetensors",
-          "inkling2_loop",
-          "image-text-to-text",
+          "ergo",
+          "text-generation",
           "conversational"
         ],
         "rank_change": null
@@ -23,9 +23,9 @@
         "rank": 2,
         "name": "baidu/Unlimited-SVG",
         "org": "baidu",
-        "trending_score": 849,
-        "downloads": 206,
-        "likes": 951,
+        "trending_score": 1174,
+        "downloads": 5610,
+        "likes": 1394,
         "url": "https://huggingface.co/baidu/Unlimited-SVG",
         "tags": [
           "transformers",
@@ -38,17 +38,17 @@
       },
       {
         "rank": 3,
-        "name": "Amazon-FMR/Ergo",
-        "org": "Amazon-FMR",
-        "trending_score": 789,
-        "downloads": 41,
-        "likes": 848,
-        "url": "https://huggingface.co/Amazon-FMR/Ergo",
+        "name": "thinkingmachines/Inkling-2-Mini",
+        "org": "thinkingmachines",
+        "trending_score": 898,
+        "downloads": 286752,
+        "likes": 3918,
+        "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
         "tags": [
           "transformers",
           "safetensors",
-          "ergo",
-          "text-generation",
+          "inkling2_loop",
+          "image-text-to-text",
           "conversational"
         ],
         "rank_change": null
@@ -57,9 +57,9 @@
         "rank": 4,
         "name": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
         "org": "prism-ml",
-        "trending_score": 776,
-        "downloads": 793413,
-        "likes": 1161,
+        "trending_score": 627,
+        "downloads": 881090,
+        "likes": 1085,
         "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
         "tags": [
           "llama.cpp",
@@ -72,18 +72,18 @@
       },
       {
         "rank": 5,
-        "name": "SulphurAI/Sulphur-3",
-        "org": "SulphurAI",
-        "trending_score": 470,
-        "downloads": 1033077,
-        "likes": 1647,
-        "url": "https://huggingface.co/SulphurAI/Sulphur-3",
+        "name": "kandinskylab/Kandinsky-ImageSR-2.0",
+        "org": "kandinskylab",
+        "trending_score": 484,
+        "downloads": 5452,
+        "likes": 571,
+        "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
         "tags": [
-          "minimax-h3",
-          "base_model:MiniMaxAI/MiniMax-H3",
-          "base_model:finetune:MiniMaxAI/MiniMax-H3",
-          "license:other",
-          "region:us"
+          "diffusers",
+          "safetensors",
+          "super-resolution",
+          "image-super-resolution",
+          "kandinsky"
         ],
         "rank_change": null
       }
@@ -311,8 +311,8 @@
         "name": "elementalsouls/Claude-BugHunter",
         "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identi",
         "url": "https://github.com/elementalsouls/Claude-BugHunter",
-        "stars": 31999,
-        "stars_delta": 1587,
+        "stars": 33430,
+        "stars_delta": 1595,
         "language": "Python",
         "language_color": "#3572A5"
       },
@@ -321,8 +321,8 @@
         "name": "obra/superpowers",
         "description": "An agentic skills framework & software development methodology that works.",
         "url": "https://github.com/obra/superpowers",
-        "stars": 330733,
-        "stars_delta": 1022,
+        "stars": 331624,
+        "stars_delta": 973,
         "language": "Shell",
         "language_color": "#89e051"
       },
@@ -331,8 +331,8 @@
         "name": "HKUDS/CLI-Anything",
         "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub:https://clianything.cc/",
         "url": "https://github.com/HKUDS/CLI-Anything",
-        "stars": 69542,
-        "stars_delta": 618,
+        "stars": 70113,
+        "stars_delta": 577,
         "language": "Python",
         "language_color": "#3572A5"
       },
@@ -341,8 +341,8 @@
         "name": "jingyaogong/minimind",
         "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
         "url": "https://github.com/jingyaogong/minimind",
-        "stars": 74395,
-        "stars_delta": 699,
+        "stars": 74960,
+        "stars_delta": 557,
         "language": "Python",
         "language_color": "#3572A5"
       },
@@ -351,8 +351,8 @@
         "name": "cursor/plugins",
         "description": "Cursor plugin specification and official plugins",
         "url": "https://github.com/cursor/plugins",
-        "stars": 20897,
-        "stars_delta": 228,
+        "stars": 21180,
+        "stars_delta": 232,
         "language": "TypeScript",
         "language_color": "#3178c6"
       }
@@ -363,8 +363,8 @@
         "name": "backnotprop/plannotator",
         "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
         "url": "https://github.com/backnotprop/plannotator",
-        "stars": 16095,
-        "stars_delta": 1222,
+        "stars": 16243,
+        "stars_delta": 1177,
         "language": "TypeScript",
         "language_color": "#3178c6"
       },
@@ -373,8 +373,8 @@
         "name": "google-labs-code/stitch-skills",
         "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude C",
         "url": "https://github.com/google-labs-code/stitch-skills",
-        "stars": 15343,
-        "stars_delta": 2622,
+        "stars": 15821,
+        "stars_delta": 2668,
         "language": "TypeScript",
         "language_color": "#3178c6"
       },
@@ -383,8 +383,8 @@
         "name": "GoogleChrome/modern-web-guidance-src",
         "description": "Keep your coding agent up to date with the latest web best practices",
         "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
-        "stars": 12284,
-        "stars_delta": 1487,
+        "stars": 12443,
+        "stars_delta": 1420,
         "language": "TypeScript",
         "language_color": "#3178c6"
       },
@@ -393,8 +393,8 @@
         "name": "n8n-io/nod",
         "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By ",
         "url": "https://github.com/n8n-io/nod",
-        "stars": 6041,
-        "stars_delta": 2504,
+        "stars": 6325,
+        "stars_delta": 2709,
         "language": "TypeScript",
         "language_color": "#3178c6"
       },
@@ -403,8 +403,8 @@
         "name": "alibaba/open-code-review",
         "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE,",
         "url": "https://github.com/alibaba/open-code-review",
-        "stars": 57760,
-        "stars_delta": 1761,
+        "stars": 57938,
+        "stars_delta": 1678,
         "language": "Go",
         "language_color": "#00ADD8"
       }
@@ -415,8 +415,8 @@
         "name": "Nutlope/hallmark",
         "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
         "url": "https://github.com/Nutlope/hallmark",
-        "stars": 64475,
-        "stars_delta": 20003,
+        "stars": 65513,
+        "stars_delta": 19575,
         "language": "CSS",
         "language_color": "#663399"
       },
@@ -425,8 +425,8 @@
         "name": "cloudflare/security-audit-skill",
         "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
         "url": "https://github.com/cloudflare/security-audit-skill",
-        "stars": 81294,
-        "stars_delta": 25473,
+        "stars": 81733,
+        "stars_delta": 24957,
         "language": "JavaScript",
         "language_color": "#f1e05a"
       },
@@ -435,8 +435,8 @@
         "name": "milind-soni/OpenMausBot",
         "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
         "url": "https://github.com/milind-soni/OpenMausBot",
-        "stars": 29819,
-        "stars_delta": 19783,
+        "stars": 30121,
+        "stars_delta": 19211,
         "language": "TypeScript",
         "language_color": "#3178c6"
       },
@@ -445,8 +445,8 @@
         "name": "pingdotgg/t3code",
         "description": "The best way to control Claude Code, Codex and more from any computer or phone",
         "url": "https://github.com/pingdotgg/t3code",
-        "stars": 86470,
-        "stars_delta": 49700,
+        "stars": 87638,
+        "stars_delta": 47623,
         "language": "TypeScript",
         "language_color": "#3178c6"
       },
@@ -455,8 +455,8 @@
         "name": "anthropics/skills",
         "description": "Public repository for Agent Skills",
         "url": "https://github.com/anthropics/skills",
-        "stars": 203336,
-        "stars_delta": 17593,
+        "stars": 203741,
+        "stars_delta": 17562,
         "language": "Python",
         "language_color": "#3572A5"
       }
@@ -531,10 +531,10 @@
         ],
         "url": "https://huggingface.co/papers/2610.14224",
         "categories": [],
-        "upvotes": 75,
+        "upvotes": 76,
         "published": "2026-10-08",
         "github_repo": "https://github.com/google-research/harness2",
-        "github_stars": 26286
+        "github_stars": 26475
       },
       {
         "rank": 2,
@@ -546,13 +546,28 @@
         ],
         "url": "https://huggingface.co/papers/2611.36099",
         "categories": [],
-        "upvotes": 11,
+        "upvotes": 14,
         "published": "2026-11-25",
         "github_repo": "https://github.com/Robbyant/lingbot-map-v2",
-        "github_stars": 603
+        "github_stars": 637
       },
       {
         "rank": 3,
+        "title": "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
+        "authors": [
+          "Xinye Li",
+          "Liuzhou Zhang",
+          "Te Sun"
+        ],
+        "url": "https://huggingface.co/papers/2612.02428",
+        "categories": [],
+        "upvotes": 124,
+        "published": "2026-11-30",
+        "github_repo": "https://github.com/GenRender-Hub/Awesome-Generative-Renderers",
+        "github_stars": 85
+      },
+      {
+        "rank": 4,
         "title": "PaperOrchestra: A Multi-Agent Framework for Automated AI Research Paper Writing",
         "authors": [
           "Yiwen Song",
@@ -564,22 +579,7 @@
         "upvotes": 25,
         "published": "2026-04-05",
         "github_repo": "https://github.com/google-research/paper-orchestra",
-        "github_stars": 7093
-      },
-      {
-        "rank": 4,
-        "title": "RAG-Anything: All-in-One RAG Framework",
-        "authors": [
-          "Zirui Guo",
-          "Xubin Ren",
-          "Lingrui Xu"
-        ],
-        "url": "https://huggingface.co/papers/2510.12323",
-        "categories": [],
-        "upvotes": 90,
-        "published": "2025-10-14",
-        "github_repo": "https://github.com/HKUDS/RAG-Anything",
-        "github_stars": 25269
+        "github_stars": 7161
       },
       {
         "rank": 5,
@@ -594,86 +594,90 @@
         "upvotes": 173,
         "published": "2024-12-28",
         "github_repo": "https://github.com/tauricresearch/tradingagents",
-        "github_stars": 124332
+        "github_stars": 124460
       }
     ],
     "arxiv_recent": [
       {
         "rank": 1,
-        "title": "SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection",
+        "title": "Grounded Policy Learning for Computer Use Agents",
         "authors": [
-          "Chenchen Jing",
-          "Hongli Guo",
-          "Huarong Jia"
+          "Hyunseo Yang",
+          "Byungwoo Jeon",
+          "Jinheon Baek"
         ],
-        "url": "https://arxiv.org/abs/2611.41910",
+        "url": "https://arxiv.org/abs/2612.04357",
         "categories": [
-          "cs.AI"
+          "cs.AI",
+          "cs.CL",
+          "cs.CV"
         ],
         "upvotes": null,
-        "published": "2026-12-01"
+        "published": "2026-12-03"
       },
       {
         "rank": 2,
-        "title": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
+        "title": "Inferring cognitive profiles with cognition-conditioned deep inverse planning",
         "authors": [
-          "Zisu Huang",
-          "Zicong Zhang",
-          "Jingwen Xu"
+          "Sounak Banerjee",
+          "Deepak Edakkattil Gopinath",
+          "Bonnie Yang"
         ],
-        "url": "https://arxiv.org/abs/2611.41901",
+        "url": "https://arxiv.org/abs/2612.04336",
         "categories": [
-          "cs.AI"
+          "cs.AI",
+          "cs.HC"
         ],
         "upvotes": null,
-        "published": "2026-12-01"
+        "published": "2026-12-03"
       },
       {
         "rank": 3,
-        "title": "Perception Before Simulation: Sketch-Based Generation of Multibody Simulation Code With Vision Language Models",
+        "title": "Permuted Evolutionary Tuning Improves Protein Language Modeling for Variant Effect Prediction",
         "authors": [
-          "Tobias Möltner",
-          "Peter Manzl",
-          "Sebastian Weyrer"
+          "Saar Shoer",
+          "Etowah Adams",
+          "Robert Steele"
         ],
-        "url": "https://arxiv.org/abs/2611.41871",
+        "url": "https://arxiv.org/abs/2612.04304",
+        "categories": [
+          "cs.AI",
+          "cs.LG"
+        ],
+        "upvotes": null,
+        "published": "2026-12-03"
+      },
+      {
+        "rank": 4,
+        "title": "What Survives Preregistered Testing in Multi-Agent Handoffs?",
+        "authors": [
+          "Xiaobo Chen",
+          "Genliang Zhu",
+          "Ziyuan Wang"
+        ],
+        "url": "https://arxiv.org/abs/2612.04274",
+        "categories": [
+          "cs.AI",
+          "cs.CL",
+          "cs.MA"
+        ],
+        "upvotes": null,
+        "published": "2026-12-03"
+      },
+      {
+        "rank": 5,
+        "title": "Object persistence under correlated RGB-D misses: a matched-count study of evidence accumulation",
+        "authors": [
+          "Abdul Basit",
+          "Ahbab Al Mohammad Siddiquee",
+          "Muhammad Shafique"
+        ],
+        "url": "https://arxiv.org/abs/2612.04232",
         "categories": [
           "cs.AI"
         ],
         "upvotes": null,
-        "published": "2026-12-01"
-      },
-      {
-        "rank": 4,
-        "title": "MExAS: Measuring Exhaustive Agentic Search",
-        "authors": [
-          "Lyuxin David Zhang",
-          "Dan Roth",
-          "Tomer Wolfson"
-        ],
-        "url": "https://arxiv.org/abs/2611.41869",
-        "categories": [
-          "cs.AI",
-          "cs.IR"
-        ],
-        "upvotes": null,
-        "published": "2026-12-01"
-      },
-      {
-        "rank": 5,
-        "title": "In Search of Machine Normativity: Towards an Approach to Study Normativity in Large Language Models",
-        "authors": [
-          "Stavros Anangou",
-          "Christoph Salge"
-        ],
-        "url": "https://arxiv.org/abs/2611.41836",
-        "categories": [
-          "cs.AI",
-          "cs.CY",
-          "cs.MA"
-        ],
-        "upvotes": null,
-        "published": "2026-12-01"
+        "published": "2026-12-03"
       }
     ]
   },
@@ -681,187 +685,187 @@
     "top": [
       {
         "rank": 1,
-        "id": 50718402,
-        "title": "Amazon Ergo: A fast, cost-effective open-weights model",
-        "url": "https://www.aboutamazon.com/amazon-ergo",
-        "discussion_url": "https://news.ycombinator.com/item?id=50718402",
-        "site": "aboutamazon.com",
-        "points": 1198,
-        "comments": 485,
-        "author": "mtw14",
-        "age": "11h ago"
+        "id": 50730738,
+        "title": "NSA advises immediate transition to post-quantum cryptography",
+        "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50730738",
+        "site": "nsa.gov",
+        "points": 1875,
+        "comments": 921,
+        "author": "intunderflow",
+        "age": "13h ago"
       },
       {
         "rank": 2,
-        "id": 50723511,
-        "title": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
-        "url": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50723511",
-        "site": "shubs.io",
-        "points": 144,
-        "comments": 87,
-        "author": "infosecau",
-        "age": "4h ago"
+        "id": 50736464,
+        "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+        "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+        "discussion_url": "https://news.ycombinator.com/item?id=50736464",
+        "site": "lists.zx2c4.com",
+        "points": 612,
+        "comments": 144,
+        "author": "cpach",
+        "age": "8h ago"
       },
       {
         "rank": 3,
-        "id": 50724245,
-        "title": "Repository Is Maintained by the New Official Heretic Community",
-        "url": "https://github.com/Vinay-Umrethe/heretic",
-        "discussion_url": "https://news.ycombinator.com/item?id=50724245",
-        "site": "github.com",
-        "points": 68,
-        "comments": 7,
-        "author": "jacquesm",
-        "age": "2h ago"
+        "id": 50740535,
+        "title": "Agent harnesses need their eBPF",
+        "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50740535",
+        "site": "ut-infraai.github.io",
+        "points": 48,
+        "comments": 10,
+        "author": "ronyw7",
+        "age": "1h ago"
       },
       {
         "rank": 4,
-        "id": 50724381,
-        "title": "OpenMono: The open-source mono font",
-        "url": "https://openmono.com/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50724381",
-        "site": "openmono.com",
-        "points": 53,
-        "comments": 16,
-        "author": "hn-aarvin",
-        "age": "2h ago"
+        "id": 50734452,
+        "title": "What to Make of the NSA Advisory",
+        "url": "https://words.filippo.io/nsa-advisory/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50734452",
+        "site": "words.filippo.io",
+        "points": 722,
+        "comments": 215,
+        "author": "jvdheyden",
+        "age": "10h ago"
       },
       {
         "rank": 5,
-        "id": 50724771,
-        "title": "TinyGo 0.45.0 Released",
-        "url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
-        "discussion_url": "https://news.ycombinator.com/item?id=50724771",
-        "site": "github.com",
-        "points": 24,
-        "comments": 2,
-        "author": "iaaan",
+        "id": 50740554,
+        "title": "Joint statement on transition to post-quantum cryptography",
+        "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50740554",
+        "site": "openai.com",
+        "points": 133,
+        "comments": 72,
+        "author": "thomasm6m6",
         "age": "1h ago"
       }
     ],
     "ask": [
       {
         "rank": 1,
-        "id": 50724817,
-        "title": "Best way to process a YouTube video/playlist on your website?",
-        "url": "https://news.ycombinator.com/item?id=50724817",
-        "discussion_url": "https://news.ycombinator.com/item?id=50724817",
-        "site": "news.ycombinator.com",
-        "points": 2,
-        "comments": 0,
-        "author": "vivzkestrel",
-        "age": "1h ago"
-      },
-      {
-        "rank": 2,
         "id": 50716606,
         "title": "Ask HN: Who is hiring? (December 2026)",
         "url": "https://news.ycombinator.com/item?id=50716606",
         "discussion_url": "https://news.ycombinator.com/item?id=50716606",
         "site": "news.ycombinator.com",
-        "points": 39,
-        "comments": 116,
+        "points": 185,
+        "comments": 213,
         "author": "whoishiring",
-        "age": "13h ago"
+        "age": "1d ago"
+      },
+      {
+        "rank": 2,
+        "id": 50716605,
+        "title": "Ask HN: Who wants to be hired? (December 2026)",
+        "url": "https://news.ycombinator.com/item?id=50716605",
+        "discussion_url": "https://news.ycombinator.com/item?id=50716605",
+        "site": "news.ycombinator.com",
+        "points": 100,
+        "comments": 475,
+        "author": "whoishiring",
+        "age": "1d ago"
       },
       {
         "rank": 3,
-        "id": 50722618,
-        "title": "Tell HN: It's not just Claude, Codex (6.2-Astra Ultra) is also sabotaging work",
-        "url": "https://news.ycombinator.com/item?id=50722618",
-        "discussion_url": "https://news.ycombinator.com/item?id=50722618",
+        "id": 50736332,
+        "title": "The New York Times is shutting down their API",
+        "url": "https://news.ycombinator.com/item?id=50736332",
+        "discussion_url": "https://news.ycombinator.com/item?id=50736332",
         "site": "news.ycombinator.com",
-        "points": 4,
-        "comments": 3,
-        "author": "emilfihlman",
-        "age": "5h ago"
+        "points": 64,
+        "comments": 15,
+        "author": "donohoe",
+        "age": "8h ago"
       },
       {
         "rank": 4,
-        "id": 50721503,
-        "title": "Did social media kill personal spaces on the internet?",
-        "url": "https://news.ycombinator.com/item?id=50721503",
-        "discussion_url": "https://news.ycombinator.com/item?id=50721503",
+        "id": 50734479,
+        "title": "Ask HN: Should kids today learn programming or jump to directing agents",
+        "url": "https://news.ycombinator.com/item?id=50734479",
+        "discussion_url": "https://news.ycombinator.com/item?id=50734479",
         "site": "news.ycombinator.com",
-        "points": 7,
-        "comments": 9,
-        "author": "I-dont-know",
-        "age": "7h ago"
+        "points": 29,
+        "comments": 35,
+        "author": "ripvanwinkle",
+        "age": "10h ago"
       },
       {
         "rank": 5,
-        "id": 50724503,
-        "title": "Caine and Buffett on the same day. RIP to two legends",
-        "url": "https://news.ycombinator.com/item?id=50724503",
-        "discussion_url": "https://news.ycombinator.com/item?id=50724503",
+        "id": 50738355,
+        "title": "Ask HN: Are you happy with your job?",
+        "url": "https://news.ycombinator.com/item?id=50738355",
+        "discussion_url": "https://news.ycombinator.com/item?id=50738355",
         "site": "news.ycombinator.com",
-        "points": 3,
-        "comments": 0,
-        "author": "hazemdawahi",
-        "age": "2h ago"
+        "points": 4,
+        "comments": 5,
+        "author": "hettygreen",
+        "age": "6h ago"
       }
     ],
     "show": [
       {
         "rank": 1,
-        "id": 50693207,
-        "title": "Show HN: Gully Cricket",
-        "url": "https://varun.ca/gully-cricket/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50693207",
-        "site": "varun.ca",
-        "points": 57,
-        "comments": 11,
-        "author": "winkerVSbecks",
-        "age": "2d ago"
+        "id": 50740889,
+        "title": "Show HN: Self-hosted Docker image registry. One container, two simple accounts",
+        "url": "https://github.com/dellarb/registreasy",
+        "discussion_url": "https://news.ycombinator.com/item?id=50740889",
+        "site": "github.com",
+        "points": 4,
+        "comments": 1,
+        "author": "dellarb",
+        "age": "54m ago"
       },
       {
         "rank": 2,
-        "id": 50690132,
-        "title": "Show HN: Learn Japanese kanji by understanding their parts",
-        "url": "https://p.migdal.pl/kanly/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50690132",
-        "site": "p.migdal.pl",
-        "points": 32,
-        "comments": 5,
-        "author": "stared",
-        "age": "2d ago"
+        "id": 50735795,
+        "title": "Show HN: Open-source guitar practice studio with stem extraction and NAM rigs",
+        "url": "https://guitarist.tools",
+        "discussion_url": "https://news.ycombinator.com/item?id=50735795",
+        "site": "guitarist.tools",
+        "points": 104,
+        "comments": 35,
+        "author": "mgechev",
+        "age": "9h ago"
       },
       {
         "rank": 3,
-        "id": 50724857,
-        "title": "Show HN: Open-Source Tour of Python",
-        "url": "https://tourofpython.dev",
-        "discussion_url": "https://news.ycombinator.com/item?id=50724857",
-        "site": "tourofpython.dev",
-        "points": 3,
-        "comments": 0,
-        "author": "kez_",
-        "age": "1h ago"
+        "id": 50730306,
+        "title": "Show HN: Pryzmera – Fast PDF viewer fully rendering on the GPU",
+        "url": "https://pryzmera.com/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50730306",
+        "site": "pryzmera.com",
+        "points": 137,
+        "comments": 54,
+        "author": "RedMindZ",
+        "age": "14h ago"
       },
       {
         "rank": 4,
-        "id": 50724683,
-        "title": "Show HN: Footnote – A project tracker that updates itself from notes and Git",
-        "url": "https://github.com/Faiziimam/Footnote",
-        "discussion_url": "https://news.ycombinator.com/item?id=50724683",
+        "id": 50740974,
+        "title": "Show HN: SolidWorks but Open Source",
+        "url": "https://github.com/rdproberts/BrokenLiquid",
+        "discussion_url": "https://news.ycombinator.com/item?id=50740974",
         "site": "github.com",
-        "points": 3,
-        "comments": 0,
-        "author": "faizimam",
-        "age": "1h ago"
+        "points": 2,
+        "comments": 1,
+        "author": "StooLue",
+        "age": "40m ago"
       },
       {
         "rank": 5,
-        "id": 50725038,
-        "title": "Show HN: Spire Survivors – Slay the Spire × Vampire Survivors in HTML5 Canvas",
-        "url": "https://spire-survivors.slay-spire-survivo.workers.dev/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50725038",
-        "site": "spire-survivors.slay-spire-survivo.workers.dev",
-        "points": 2,
-        "comments": 0,
-        "author": "sunzhousz",
-        "age": "36m ago"
+        "id": 50730725,
+        "title": "Show HN: Warpspec – TLA+ model checking on a GPU, 4,600× faster than TLC",
+        "url": "https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50730725",
+        "site": "praveenperera.com",
+        "points": 92,
+        "comments": 19,
+        "author": "praveenperera",
+        "age": "13h ago"
       }
     ]
   }
