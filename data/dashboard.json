@@ -1,31 +1,14 @@
 {
-  "generated": "2026-12-04T06:29:51Z",
+  "generated": "2026-12-04T14:34:13Z",
   "models": {
     "trending": [
       {
         "rank": 1,
-        "name": "Amazon-FMR/Ergo",
-        "org": "Amazon-FMR",
-        "trending_score": 1737,
-        "downloads": 10312,
-        "likes": 2075,
-        "url": "https://huggingface.co/Amazon-FMR/Ergo",
-        "tags": [
-          "transformers",
-          "safetensors",
-          "ergo",
-          "text-generation",
-          "conversational"
-        ],
-        "rank_change": null
-      },
-      {
-        "rank": 2,
         "name": "Qwen/Qwen4-35B-A3B",
         "org": "Qwen",
-        "trending_score": 1616,
+        "trending_score": 3062,
         "downloads": 12,
-        "likes": 1741,
+        "likes": 3309,
         "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
         "tags": [
           "transformers",
@@ -37,12 +20,29 @@
         "rank_change": null
       },
       {
+        "rank": 2,
+        "name": "Amazon-FMR/Ergo",
+        "org": "Amazon-FMR",
+        "trending_score": 1789,
+        "downloads": 10312,
+        "likes": 2142,
+        "url": "https://huggingface.co/Amazon-FMR/Ergo",
+        "tags": [
+          "transformers",
+          "safetensors",
+          "ergo",
+          "text-generation",
+          "conversational"
+        ],
+        "rank_change": null
+      },
+      {
         "rank": 3,
         "name": "baidu/Unlimited-SVG",
         "org": "baidu",
-        "trending_score": 1379,
+        "trending_score": 1446,
         "downloads": 20060,
-        "likes": 1638,
+        "likes": 1717,
         "url": "https://huggingface.co/baidu/Unlimited-SVG",
         "tags": [
           "transformers",
@@ -55,11 +55,28 @@
       },
       {
         "rank": 4,
+        "name": "unsloth/Qwen4-35B-A3B-GGUF",
+        "org": "unsloth",
+        "trending_score": 976,
+        "downloads": 0,
+        "likes": 1017,
+        "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+        "tags": [
+          "gguf",
+          "unsloth",
+          "qwen",
+          "qwen4_moe",
+          "image-text-to-text"
+        ],
+        "rank_change": null
+      },
+      {
+        "rank": 5,
         "name": "thinkingmachines/Inkling-2-Mini",
         "org": "thinkingmachines",
-        "trending_score": 834,
+        "trending_score": 818,
         "downloads": 300528,
-        "likes": 4061,
+        "likes": 4095,
         "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
         "tags": [
           "transformers",
@@ -67,23 +84,6 @@
           "inkling2_loop",
           "image-text-to-text",
           "conversational"
-        ],
-        "rank_change": null
-      },
-      {
-        "rank": 5,
-        "name": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-        "org": "prism-ml",
-        "trending_score": 537,
-        "downloads": 962541,
-        "likes": 1181,
-        "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-        "tags": [
-          "llama.cpp",
-          "gguf",
-          "ternary",
-          "2-bit",
-          "llama-cpp"
         ],
         "rank_change": null
       }
@@ -308,157 +308,157 @@
     "daily": [
       {
         "rank": 1,
-        "name": "elementalsouls/Claude-BugHunter",
-        "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identi",
-        "url": "https://github.com/elementalsouls/Claude-BugHunter",
-        "stars": 34726,
-        "stars_delta": 1422,
-        "language": "Python",
-        "language_color": "#3572A5"
-      },
-      {
-        "rank": 2,
-        "name": "obra/superpowers",
-        "description": "An agentic skills framework & software development methodology that works.",
-        "url": "https://github.com/obra/superpowers",
-        "stars": 332417,
-        "stars_delta": 904,
+        "name": "mattpocock/skills",
+        "description": "Skills for Real Engineers. Straight from my .agents directory.",
+        "url": "https://github.com/mattpocock/skills",
+        "stars": 339089,
+        "stars_delta": 743,
         "language": "Shell",
         "language_color": "#89e051"
       },
       {
+        "rank": 2,
+        "name": "bitcoin/bitcoin",
+        "description": "Bitcoin Core integration/staging tree",
+        "url": "https://github.com/bitcoin/bitcoin",
+        "stars": 90904,
+        "stars_delta": 47,
+        "language": "C++",
+        "language_color": "#f34b7d"
+      },
+      {
         "rank": 3,
-        "name": "HKUDS/CLI-Anything",
-        "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub:https://clianything.cc/",
-        "url": "https://github.com/HKUDS/CLI-Anything",
-        "stars": 70698,
-        "stars_delta": 585,
-        "language": "Python",
-        "language_color": "#3572A5"
+        "name": "thesysdev/openui",
+        "description": "The Open Standard for Generative UI",
+        "url": "https://github.com/thesysdev/openui",
+        "stars": 16822,
+        "stars_delta": 222,
+        "language": "TypeScript",
+        "language_color": "#3178c6"
       },
       {
         "rank": 4,
-        "name": "jingyaogong/minimind",
-        "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
-        "url": "https://github.com/jingyaogong/minimind",
-        "stars": 75415,
-        "stars_delta": 513,
+        "name": "andrewyng/openworker",
+        "description": "",
+        "url": "https://github.com/andrewyng/openworker",
+        "stars": 20227,
+        "stars_delta": 291,
         "language": "Python",
         "language_color": "#3572A5"
       },
       {
         "rank": 5,
-        "name": "cursor/plugins",
-        "description": "Cursor plugin specification and official plugins",
-        "url": "https://github.com/cursor/plugins",
-        "stars": 21454,
-        "stars_delta": 290,
-        "language": "TypeScript",
-        "language_color": "#3178c6"
+        "name": "Universidade-Livre/ciencia-da-computacao",
+        "description": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
+        "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
+        "stars": 21230,
+        "stars_delta": 58,
+        "language": "",
+        "language_color": "#586069"
       }
     ],
     "weekly": [
       {
         "rank": 1,
-        "name": "backnotprop/plannotator",
-        "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
-        "url": "https://github.com/backnotprop/plannotator",
-        "stars": 16404,
-        "stars_delta": 1153,
-        "language": "TypeScript",
-        "language_color": "#3178c6"
+        "name": "anthropics/formal-math",
+        "description": "",
+        "url": "https://github.com/anthropics/formal-math",
+        "stars": 1861,
+        "stars_delta": 757,
+        "language": "Lean",
+        "language_color": "#ccc"
       },
       {
         "rank": 2,
-        "name": "google-labs-code/stitch-skills",
-        "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude C",
-        "url": "https://github.com/google-labs-code/stitch-skills",
-        "stars": 16249,
-        "stars_delta": 2852,
-        "language": "TypeScript",
-        "language_color": "#3178c6"
+        "name": "p-e-w/heretic",
+        "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+        "url": "https://github.com/p-e-w/heretic",
+        "stars": 45409,
+        "stars_delta": 2043,
+        "language": "Python",
+        "language_color": "#3572A5"
       },
       {
         "rank": 3,
-        "name": "GoogleChrome/modern-web-guidance-src",
-        "description": "Keep your coding agent up to date with the latest web best practices",
-        "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
-        "stars": 12556,
-        "stars_delta": 1319,
-        "language": "TypeScript",
-        "language_color": "#3178c6"
+        "name": "elementalsouls/Claude-BugHunter",
+        "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identi",
+        "url": "https://github.com/elementalsouls/Claude-BugHunter",
+        "stars": 35093,
+        "stars_delta": 10237,
+        "language": "Python",
+        "language_color": "#3572A5"
       },
       {
         "rank": 4,
-        "name": "n8n-io/nod",
-        "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By ",
-        "url": "https://github.com/n8n-io/nod",
-        "stars": 6618,
-        "stars_delta": 2652,
-        "language": "TypeScript",
-        "language_color": "#3178c6"
+        "name": "zhouxiaoka/autoclip",
+        "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Sho",
+        "url": "https://github.com/zhouxiaoka/autoclip",
+        "stars": 21967,
+        "stars_delta": 4778,
+        "language": "Python",
+        "language_color": "#3572A5"
       },
       {
         "rank": 5,
-        "name": "alibaba/open-code-review",
-        "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE,",
-        "url": "https://github.com/alibaba/open-code-review",
-        "stars": 58117,
-        "stars_delta": 1511,
-        "language": "Go",
-        "language_color": "#00ADD8"
+        "name": "mvanhorn/last30days-skill",
+        "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+        "url": "https://github.com/mvanhorn/last30days-skill",
+        "stars": 80545,
+        "stars_delta": 4623,
+        "language": "Python",
+        "language_color": "#3572A5"
       }
     ],
     "monthly": [
       {
         "rank": 1,
-        "name": "Nutlope/hallmark",
-        "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
-        "url": "https://github.com/Nutlope/hallmark",
-        "stars": 66392,
-        "stars_delta": 19701,
-        "language": "CSS",
-        "language_color": "#663399"
+        "name": "elementalsouls/Claude-BugHunter",
+        "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identi",
+        "url": "https://github.com/elementalsouls/Claude-BugHunter",
+        "stars": 35093,
+        "stars_delta": 28887,
+        "language": "Python",
+        "language_color": "#3572A5"
       },
       {
         "rank": 2,
-        "name": "cloudflare/security-audit-skill",
-        "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-        "url": "https://github.com/cloudflare/security-audit-skill",
-        "stars": 82118,
-        "stars_delta": 24416,
-        "language": "JavaScript",
-        "language_color": "#f1e05a"
+        "name": "backnotprop/plannotator",
+        "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
+        "url": "https://github.com/backnotprop/plannotator",
+        "stars": 16462,
+        "stars_delta": 6555,
+        "language": "TypeScript",
+        "language_color": "#3178c6"
       },
       {
         "rank": 3,
-        "name": "milind-soni/OpenMausBot",
-        "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
-        "url": "https://github.com/milind-soni/OpenMausBot",
-        "stars": 30391,
-        "stars_delta": 18938,
+        "name": "google-labs-code/stitch-skills",
+        "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude C",
+        "url": "https://github.com/google-labs-code/stitch-skills",
+        "stars": 16386,
+        "stars_delta": 7398,
         "language": "TypeScript",
         "language_color": "#3178c6"
       },
       {
         "rank": 4,
-        "name": "pingdotgg/t3code",
-        "description": "The best way to control Claude Code, Codex and more from any computer or phone",
-        "url": "https://github.com/pingdotgg/t3code",
-        "stars": 88758,
-        "stars_delta": 45414,
-        "language": "TypeScript",
-        "language_color": "#3178c6"
-      },
-      {
-        "rank": 5,
         "name": "anthropics/skills",
         "description": "Public repository for Agent Skills",
         "url": "https://github.com/anthropics/skills",
-        "stars": 204135,
+        "stars": 204278,
         "stars_delta": 17590,
         "language": "Python",
         "language_color": "#3572A5"
+      },
+      {
+        "rank": 5,
+        "name": "milind-soni/OpenMausBot",
+        "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
+        "url": "https://github.com/milind-soni/OpenMausBot",
+        "stars": 30495,
+        "stars_delta": 18938,
+        "language": "TypeScript",
+        "language_color": "#3178c6"
       }
     ],
     "frameworks": [
@@ -531,7 +531,7 @@
         ],
         "url": "https://huggingface.co/papers/2612.02442",
         "categories": [],
-        "upvotes": 167,
+        "upvotes": 173,
         "published": "2026-11-30",
         "github_repo": "https://github.com/microsoft/FreeHand",
         "github_stars": 1253
@@ -546,10 +546,10 @@
         ],
         "url": "https://huggingface.co/papers/2610.14224",
         "categories": [],
-        "upvotes": 80,
+        "upvotes": 82,
         "published": "2026-10-08",
         "github_repo": "https://github.com/google-research/harness2",
-        "github_stars": 26800
+        "github_stars": 26927
       },
       {
         "rank": 3,
@@ -561,7 +561,7 @@
         ],
         "url": "https://huggingface.co/papers/2412.20138",
         "categories": [],
-        "upvotes": 173,
+        "upvotes": 174,
         "published": "2024-12-28",
         "github_repo": "https://github.com/tauricresearch/tradingagents",
         "github_stars": 124655
@@ -576,25 +576,25 @@
         ],
         "url": "https://huggingface.co/papers/2612.02557",
         "categories": [],
-        "upvotes": 45,
+        "upvotes": 47,
         "published": "2026-11-30",
         "github_repo": "https://github.com/molinx-ai/Neso",
         "github_stars": 94
       },
       {
         "rank": 5,
-        "title": "PaperOrchestra: A Multi-Agent Framework for Automated AI Research Paper Writing",
+        "title": "PaddleOCR-VL-1.8: Higher Accuracy, Faster Inference and Broader Language Coverage for Document Parsing",
         "authors": [
-          "Yiwen Song",
-          "Yale Song",
-          "Tomas Pfister"
+          "Cheng Cui",
+          "Zhichao Liu",
+          "Yubo Zhang"
         ],
-        "url": "https://huggingface.co/papers/2604.05018",
+        "url": "https://huggingface.co/papers/2612.04209",
         "categories": [],
-        "upvotes": 26,
-        "published": "2026-04-05",
-        "github_repo": "https://github.com/google-research/paper-orchestra",
-        "github_stars": 7232
+        "upvotes": 14,
+        "published": "2026-12-01",
+        "github_repo": "https://github.com/PaddlePaddle/PaddleOCR",
+        "github_stars": 93722
       }
     ],
     "arxiv_recent": [
@@ -683,87 +683,87 @@
     "top": [
       {
         "rank": 1,
-        "id": 50756380,
-        "title": "Memtest86 v9.10 adds NUMA support for multi-socket servers",
-        "url": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
-        "discussion_url": "https://news.ycombinator.com/item?id=50756380",
-        "site": "github.com",
-        "points": 58,
-        "comments": 2,
-        "author": "FiderHi",
-        "age": "2h ago"
+        "id": 50758376,
+        "title": "How I almost found the eMudhra d=4 Private Key",
+        "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+        "discussion_url": "https://news.ycombinator.com/item?id=50758376",
+        "site": "blog.hboeck.de",
+        "points": 222,
+        "comments": 40,
+        "author": "hannob",
+        "age": "5h ago"
       },
       {
         "rank": 2,
+        "id": 50759568,
+        "title": "Got PQC?",
+        "url": "https://www.gotpqc.com",
+        "discussion_url": "https://news.ycombinator.com/item?id=50759568",
+        "site": "gotpqc.com",
+        "points": 50,
+        "comments": 23,
+        "author": "owenthejumper",
+        "age": "2h ago"
+      },
+      {
+        "rank": 3,
+        "id": 50758542,
+        "title": "An OS with no threads: The Actor Model",
+        "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50758542",
+        "site": "timdbg.com",
+        "points": 153,
+        "comments": 68,
+        "author": "ingve",
+        "age": "4h ago"
+      },
+      {
+        "rank": 4,
+        "id": 50760520,
+        "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+        "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50760520",
+        "site": "reddit.com",
+        "points": 95,
+        "comments": 29,
+        "author": "sheep1165",
+        "age": "58m ago"
+      },
+      {
+        "rank": 5,
         "id": 50756729,
         "title": "Keeping HTTPS Connections Safe in Chrome",
         "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
         "discussion_url": "https://news.ycombinator.com/item?id=50756729",
         "site": "blog.google",
-        "points": 36,
-        "comments": 7,
+        "points": 375,
+        "comments": 200,
         "author": "arwt",
-        "age": "1h ago"
-      },
-      {
-        "rank": 3,
-        "id": 50754860,
-        "title": "I quit big tech to build with AI",
-        "url": "https://drawsolve.com/blog/building-with-ai",
-        "discussion_url": "https://news.ycombinator.com/item?id=50754860",
-        "site": "drawsolve.com",
-        "points": 369,
-        "comments": 211,
-        "author": "James_Stryker_D",
-        "age": "5h ago"
-      },
-      {
-        "rank": 4,
-        "id": 50755448,
-        "title": "Qwen4-35B-A3B",
-        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-        "discussion_url": "https://news.ycombinator.com/item?id=50755448",
-        "site": "huggingface.co",
-        "points": 467,
-        "comments": 91,
-        "author": "Philpax",
-        "age": "4h ago"
-      },
-      {
-        "rank": 5,
-        "id": 50748168,
-        "title": "How far behind are open-weight models?",
-        "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
-        "discussion_url": "https://news.ycombinator.com/item?id=50748168",
-        "site": "sebastianraschka.com",
-        "points": 608,
-        "comments": 487,
-        "author": "ModelForge",
-        "age": "14h ago"
+        "age": "9h ago"
       }
     ],
     "ask": [
       {
         "rank": 1,
-        "id": 50756565,
-        "title": "Tell HN: HN search (Algolia) supports exact match using straight quotes only",
-        "url": "https://news.ycombinator.com/item?id=50756565",
-        "discussion_url": "https://news.ycombinator.com/item?id=50756565",
-        "site": "news.ycombinator.com",
-        "points": 3,
-        "comments": 4,
-        "author": "Barbing",
-        "age": "1h ago"
-      },
-      {
-        "rank": 2,
         "id": 50716605,
         "title": "Ask HN: Who wants to be hired? (December 2026)",
         "url": "https://news.ycombinator.com/item?id=50716605",
         "discussion_url": "https://news.ycombinator.com/item?id=50716605",
         "site": "news.ycombinator.com",
-        "points": 112,
-        "comments": 586,
+        "points": 113,
+        "comments": 599,
+        "author": "whoishiring",
+        "age": "2d ago"
+      },
+      {
+        "rank": 2,
+        "id": 50716606,
+        "title": "Ask HN: Who is hiring? (December 2026)",
+        "url": "https://news.ycombinator.com/item?id=50716606",
+        "discussion_url": "https://news.ycombinator.com/item?id=50716606",
+        "site": "news.ycombinator.com",
+        "points": 228,
+        "comments": 256,
         "author": "whoishiring",
         "age": "2d ago"
       },
@@ -774,96 +774,96 @@
         "url": "https://news.ycombinator.com/item?id=50755933",
         "discussion_url": "https://news.ycombinator.com/item?id=50755933",
         "site": "news.ycombinator.com",
-        "points": 9,
-        "comments": 16,
+        "points": 11,
+        "comments": 35,
         "author": "vinhnx",
-        "age": "3h ago"
+        "age": "11h ago"
       },
       {
         "rank": 4,
-        "id": 50716606,
-        "title": "Ask HN: Who is hiring? (December 2026)",
-        "url": "https://news.ycombinator.com/item?id=50716606",
-        "discussion_url": "https://news.ycombinator.com/item?id=50716606",
+        "id": 50756565,
+        "title": "Tell HN: HN search (Algolia) supports exact match using straight quotes only",
+        "url": "https://news.ycombinator.com/item?id=50756565",
+        "discussion_url": "https://news.ycombinator.com/item?id=50756565",
         "site": "news.ycombinator.com",
-        "points": 227,
-        "comments": 247,
-        "author": "whoishiring",
-        "age": "2d ago"
+        "points": 4,
+        "comments": 5,
+        "author": "Barbing",
+        "age": "9h ago"
       },
       {
         "rank": 5,
-        "id": 50736332,
-        "title": "The New York Times is shutting down their API",
-        "url": "https://news.ycombinator.com/item?id=50736332",
-        "discussion_url": "https://news.ycombinator.com/item?id=50736332",
+        "id": 50757609,
+        "title": "Ask HN: Why are so many of the 'new' posts so quickly [dead] these days?",
+        "url": "https://news.ycombinator.com/item?id=50757609",
+        "discussion_url": "https://news.ycombinator.com/item?id=50757609",
         "site": "news.ycombinator.com",
-        "points": 84,
-        "comments": 21,
-        "author": "donohoe",
-        "age": "1d ago"
+        "points": 4,
+        "comments": 7,
+        "author": "jMyles",
+        "age": "6h ago"
       }
     ],
     "show": [
       {
         "rank": 1,
+        "id": 50761002,
+        "title": "Show HN: Serra – run your coding agents from Slack, Telegram, Discord or ClickUp",
+        "url": "https://github.com/isacssw/serra",
+        "discussion_url": "https://news.ycombinator.com/item?id=50761002",
+        "site": "github.com",
+        "points": 3,
+        "comments": 0,
+        "author": "isacbuilds",
+        "age": "23m ago"
+      },
+      {
+        "rank": 2,
+        "id": 50760218,
+        "title": "Show HN: Everglow – a private AI journal for iPhone that cites your own entries",
+        "url": "https://apps.apple.com/us/app/everglow-ai-journal-diary/id6775044981",
+        "discussion_url": "https://news.ycombinator.com/item?id=50760218",
+        "site": "apps.apple.com",
+        "points": 4,
+        "comments": 1,
+        "author": "xander_1024",
+        "age": "1h ago"
+      },
+      {
+        "rank": 3,
         "id": 50706368,
         "title": "Show HN: ArchLang – floor plans as code, compiled to SVG/DXF/PDF",
         "url": "https://playground.archlang.uk/",
         "discussion_url": "https://news.ycombinator.com/item?id=50706368",
         "site": "playground.archlang.uk",
-        "points": 211,
-        "comments": 58,
+        "points": 253,
+        "comments": 67,
         "author": "chanmeng",
         "age": "3d ago"
       },
       {
-        "rank": 2,
-        "id": 50746009,
-        "title": "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs",
-        "url": "https://github.com/giovantenne/nixorium",
-        "discussion_url": "https://news.ycombinator.com/item?id=50746009",
-        "site": "github.com",
-        "points": 135,
-        "comments": 51,
-        "author": "zener79",
-        "age": "16h ago"
-      },
-      {
-        "rank": 3,
+        "rank": 4,
         "id": 50742379,
         "title": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
         "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
         "discussion_url": "https://news.ycombinator.com/item?id=50742379",
         "site": "github.com",
-        "points": 267,
-        "comments": 87,
+        "points": 275,
+        "comments": 90,
         "author": "nonadhocproblem",
-        "age": "22h ago"
+        "age": "1d ago"
       },
       {
-        "rank": 4,
+        "rank": 5,
         "id": 50741720,
         "title": "Show HN: Custom X64-86 Operating System Written from Scratch",
         "url": "https://github.com/adriantips/boltossource",
         "discussion_url": "https://news.ycombinator.com/item?id=50741720",
         "site": "github.com",
-        "points": 12,
-        "comments": 8,
+        "points": 52,
+        "comments": 29,
         "author": "adrianbyte",
-        "age": "23h ago"
-      },
-      {
-        "rank": 5,
-        "id": 50706875,
-        "title": "Show HN: Simulating a 1975 dungeon board game to fix its class balance",
-        "url": "https://github.com/someben/dungeon-bang",
-        "discussion_url": "https://news.ycombinator.com/item?id=50706875",
-        "site": "github.com",
-        "points": 119,
-        "comments": 45,
-        "author": "someben",
-        "age": "3d ago"
+        "age": "1d ago"
       }
     ]
   }
