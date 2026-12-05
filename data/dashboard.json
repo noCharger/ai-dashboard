@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-05T15:25:09Z",
+  "generated": "2026-12-05T20:59:23Z",
   "models": {
     "trending": [
       {
         "rank": 1,
         "name": "Qwen/Qwen4-35B-A3B",
         "org": "Qwen",
-        "trending_score": 4386,
+        "trending_score": 4561,
         "downloads": 63617,
-        "likes": 4880,
+        "likes": 5097,
         "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
         "tags": [
           "transformers",
@@ -23,9 +23,9 @@
         "rank": 2,
         "name": "Amazon-FMR/Ergo",
         "org": "Amazon-FMR",
-        "trending_score": 1901,
+        "trending_score": 1918,
         "downloads": 20274,
-        "likes": 2317,
+        "likes": 2343,
         "url": "https://huggingface.co/Amazon-FMR/Ergo",
         "tags": [
           "transformers",
@@ -38,28 +38,11 @@
       },
       {
         "rank": 3,
-        "name": "baidu/Unlimited-SVG",
-        "org": "baidu",
-        "trending_score": 1566,
-        "downloads": 24016,
-        "likes": 1881,
-        "url": "https://huggingface.co/baidu/Unlimited-SVG",
-        "tags": [
-          "transformers",
-          "safetensors",
-          "deepseek_vl_v2",
-          "feature-extraction",
-          "baidu"
-        ],
-        "rank_change": null
-      },
-      {
-        "rank": 4,
         "name": "unsloth/Qwen4-35B-A3B-GGUF",
         "org": "unsloth",
-        "trending_score": 1517,
+        "trending_score": 1606,
         "downloads": 7423061,
-        "likes": 1664,
+        "likes": 1768,
         "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
         "tags": [
           "gguf",
@@ -71,12 +54,29 @@
         "rank_change": null
       },
       {
+        "rank": 4,
+        "name": "baidu/Unlimited-SVG",
+        "org": "baidu",
+        "trending_score": 1585,
+        "downloads": 24016,
+        "likes": 1907,
+        "url": "https://huggingface.co/baidu/Unlimited-SVG",
+        "tags": [
+          "transformers",
+          "safetensors",
+          "deepseek_vl_v2",
+          "feature-extraction",
+          "baidu"
+        ],
+        "rank_change": null
+      },
+      {
         "rank": 5,
         "name": "thinkingmachines/Inkling-2-Mini",
         "org": "thinkingmachines",
-        "trending_score": 747,
+        "trending_score": 734,
         "downloads": 335645,
-        "likes": 3972,
+        "likes": 3990,
         "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
         "tags": [
           "transformers",
@@ -311,7 +311,7 @@
         "name": "Infisical/infisical",
         "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
         "url": "https://github.com/Infisical/infisical",
-        "stars": 31719,
+        "stars": 31866,
         "stars_delta": 513,
         "language": "TypeScript",
         "language_color": "#3178c6"
@@ -321,7 +321,7 @@
         "name": "jundot/omlx",
         "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
         "url": "https://github.com/jundot/omlx",
-        "stars": 24359,
+        "stars": 24428,
         "stars_delta": 75,
         "language": "Python",
         "language_color": "#3572A5"
@@ -331,7 +331,7 @@
         "name": "unslothai/unsloth",
         "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
         "url": "https://github.com/unslothai/unsloth",
-        "stars": 81028,
+        "stars": 81141,
         "stars_delta": 175,
         "language": "Python",
         "language_color": "#3572A5"
@@ -341,7 +341,7 @@
         "name": "mattpocock/skills",
         "description": "Skills for Real Engineers. Straight from my .agents directory.",
         "url": "https://github.com/mattpocock/skills",
-        "stars": 340144,
+        "stars": 340385,
         "stars_delta": 1117,
         "language": "Shell",
         "language_color": "#89e051"
@@ -351,7 +351,7 @@
         "name": "bitcoin/bitcoin",
         "description": "Bitcoin Core integration/staging tree",
         "url": "https://github.com/bitcoin/bitcoin",
-        "stars": 91214,
+        "stars": 91271,
         "stars_delta": 309,
         "language": "C++",
         "language_color": "#f34b7d"
@@ -363,7 +363,7 @@
         "name": "anthropics/formal-math",
         "description": "",
         "url": "https://github.com/anthropics/formal-math",
-        "stars": 1986,
+        "stars": 2011,
         "stars_delta": 761,
         "language": "Lean",
         "language_color": "#3d6ac9"
@@ -373,7 +373,7 @@
         "name": "p-e-w/heretic",
         "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
         "url": "https://github.com/p-e-w/heretic",
-        "stars": 45630,
+        "stars": 45675,
         "stars_delta": 2050,
         "language": "Python",
         "language_color": "#3572A5"
@@ -383,7 +383,7 @@
         "name": "VoltAgent/awesome-design-md",
         "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
         "url": "https://github.com/VoltAgent/awesome-design-md",
-        "stars": 134261,
+        "stars": 134621,
         "stars_delta": 3289,
         "language": "",
         "language_color": "#586069"
@@ -393,7 +393,7 @@
         "name": "mvanhorn/last30days-skill",
         "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
         "url": "https://github.com/mvanhorn/last30days-skill",
-        "stars": 80955,
+        "stars": 81030,
         "stars_delta": 4550,
         "language": "Python",
         "language_color": "#3572A5"
@@ -403,7 +403,7 @@
         "name": "zhouxiaoka/autoclip",
         "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Sho",
         "url": "https://github.com/zhouxiaoka/autoclip",
-        "stars": 22281,
+        "stars": 22327,
         "stars_delta": 4676,
         "language": "Python",
         "language_color": "#3572A5"
@@ -415,7 +415,7 @@
         "name": "backnotprop/plannotator",
         "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
         "url": "https://github.com/backnotprop/plannotator",
-        "stars": 16572,
+        "stars": 16598,
         "stars_delta": 6704,
         "language": "TypeScript",
         "language_color": "#3178c6"
@@ -425,7 +425,7 @@
         "name": "google-labs-code/stitch-skills",
         "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude C",
         "url": "https://github.com/google-labs-code/stitch-skills",
-        "stars": 16655,
+        "stars": 16695,
         "stars_delta": 7782,
         "language": "TypeScript",
         "language_color": "#3178c6"
@@ -435,7 +435,7 @@
         "name": "anthropics/skills",
         "description": "Public repository for Agent Skills",
         "url": "https://github.com/anthropics/skills",
-        "stars": 204635,
+        "stars": 204727,
         "stars_delta": 17628,
         "language": "Python",
         "language_color": "#3572A5"
@@ -445,7 +445,7 @@
         "name": "mvanhorn/last30days-skill",
         "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
         "url": "https://github.com/mvanhorn/last30days-skill",
-        "stars": 80955,
+        "stars": 81030,
         "stars_delta": 14334,
         "language": "Python",
         "language_color": "#3572A5"
@@ -455,7 +455,7 @@
         "name": "HKUDS/CLI-Anything",
         "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub:https://clianything.cc/",
         "url": "https://github.com/HKUDS/CLI-Anything",
-        "stars": 71195,
+        "stars": 71247,
         "stars_delta": 12922,
         "language": "Python",
         "language_color": "#3572A5"
@@ -531,10 +531,10 @@
         ],
         "url": "https://huggingface.co/papers/2612.02442",
         "categories": [],
-        "upvotes": 180,
+        "upvotes": 182,
         "published": "2026-11-30",
         "github_repo": "https://github.com/microsoft/FreeHand",
-        "github_stars": 1783
+        "github_stars": 2254
       },
       {
         "rank": 2,
@@ -549,7 +549,7 @@
         "upvotes": 175,
         "published": "2024-12-28",
         "github_repo": "https://github.com/tauricresearch/tradingagents",
-        "github_stars": 125248
+        "github_stars": 125431
       },
       {
         "rank": 3,
@@ -594,7 +594,7 @@
         "upvotes": 16,
         "published": "2026-12-01",
         "github_repo": "https://github.com/PaddlePaddle/PaddleOCR",
-        "github_stars": 93805
+        "github_stars": 93834
       }
     ],
     "arxiv_recent": [
@@ -683,63 +683,63 @@
     "top": [
       {
         "rank": 1,
-        "id": 50772169,
-        "title": "Attention Costs $100k",
-        "url": "https://tornikeo.com/your-attention-costs-100k/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50772169",
-        "site": "tornikeo.com",
-        "points": 564,
-        "comments": 271,
-        "author": "tornikeo",
-        "age": "4h ago"
+        "id": 50775641,
+        "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+        "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+        "discussion_url": "https://news.ycombinator.com/item?id=50775641",
+        "site": "anthropic.com",
+        "points": 556,
+        "comments": 457,
+        "author": "aghuang",
+        "age": "3h ago"
       },
       {
         "rank": 2,
+        "id": 50776787,
+        "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+        "url": "https://dreamstation.systems/personal/dkimdebian.html",
+        "discussion_url": "https://news.ycombinator.com/item?id=50776787",
+        "site": "dreamstation.systems",
+        "points": 80,
+        "comments": 12,
+        "author": "robinpie",
+        "age": "1h ago"
+      },
+      {
+        "rank": 3,
         "id": 50772977,
         "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
         "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
         "discussion_url": "https://news.ycombinator.com/item?id=50772977",
         "site": "github.com",
-        "points": 106,
-        "comments": 34,
+        "points": 461,
+        "comments": 233,
         "author": "throw0101d",
-        "age": "2h ago"
-      },
-      {
-        "rank": 3,
-        "id": 50771319,
-        "title": "California to require businesses to provide customers with human support",
-        "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
-        "discussion_url": "https://news.ycombinator.com/item?id=50771319",
-        "site": "calmatters.digitaldemocracy.org",
-        "points": 317,
-        "comments": 182,
-        "author": "DeepLogin",
-        "age": "7h ago"
-      },
-      {
-        "rank": 4,
-        "id": 50770970,
-        "title": "Google Play Integrity locks out alternative operating systems",
-        "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
-        "discussion_url": "https://news.ycombinator.com/item?id=50770970",
-        "site": "consumerrights.wiki",
-        "points": 479,
-        "comments": 223,
-        "author": "DeepLogin",
         "age": "8h ago"
       },
       {
+        "rank": 4,
+        "id": 50774578,
+        "title": "Mistral Vibe: The coding agent for chonky codebases",
+        "url": "https://mistral.ai/products/vibe/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50774578",
+        "site": "mistral.ai",
+        "points": 218,
+        "comments": 74,
+        "author": "doener",
+        "age": "5h ago"
+      },
+      {
         "rank": 5,
-        "id": 50772881,
-        "title": "OpenEMR Electronic Health Record Platform Under Siege",
-        "url": "https://www.vulncheck.com/blog/openemr-under-siege",
-        "discussion_url": "https://news.ycombinator.com/item?id=50772881",
-        "site": "vulncheck.com",
-        "points": 29,
-        "comments": 0,
-        "author": "ersinesen",
-        "age": "2h ago"
+        "id": 50775795,
+        "title": "Yes, P-256 is probably cooked",
+        "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50775795",
+        "site": "int08h.com",
+        "points": 84,
+        "comments": 32,
+        "author": "int08h",
+        "age": "3h ago"
       }
     ],
     "ask": [
@@ -750,120 +750,120 @@
         "url": "https://news.ycombinator.com/item?id=50773852",
         "discussion_url": "https://news.ycombinator.com/item?id=50773852",
         "site": "news.ycombinator.com",
-        "points": 6,
-        "comments": 1,
+        "points": 43,
+        "comments": 30,
         "author": "helaoban",
-        "age": "1h ago"
+        "age": "6h ago"
       },
       {
         "rank": 2,
+        "id": 50776204,
+        "title": "Ask HN: 0 to 1 Market Research",
+        "url": "https://news.ycombinator.com/item?id=50776204",
+        "discussion_url": "https://news.ycombinator.com/item?id=50776204",
+        "site": "news.ycombinator.com",
+        "points": 3,
+        "comments": 2,
+        "author": "taskfilm",
+        "age": "2h ago"
+      },
+      {
+        "rank": 3,
         "id": 50773466,
         "title": "What if Bitcoin got cracked and nothing replaced it? It just went away.",
         "url": "https://news.ycombinator.com/item?id=50773466",
         "discussion_url": "https://news.ycombinator.com/item?id=50773466",
         "site": "news.ycombinator.com",
-        "points": 5,
-        "comments": 8,
+        "points": 11,
+        "comments": 15,
         "author": "AbstractH24",
-        "age": "1h ago"
+        "age": "7h ago"
       },
       {
-        "rank": 3,
+        "rank": 4,
+        "id": 50775153,
+        "title": "Tell HN: Alan Kay's domain, squeakland.org, redirects to a suspicious website",
+        "url": "https://news.ycombinator.com/item?id=50775153",
+        "discussion_url": "https://news.ycombinator.com/item?id=50775153",
+        "site": "news.ycombinator.com",
+        "points": 3,
+        "comments": 1,
+        "author": "JMiao",
+        "age": "4h ago"
+      },
+      {
+        "rank": 5,
         "id": 50716605,
         "title": "Ask HN: Who wants to be hired? (December 2026)",
         "url": "https://news.ycombinator.com/item?id=50716605",
         "discussion_url": "https://news.ycombinator.com/item?id=50716605",
         "site": "news.ycombinator.com",
-        "points": 116,
-        "comments": 640,
+        "points": 118,
+        "comments": 646,
         "author": "whoishiring",
-        "age": "3d ago"
-      },
-      {
-        "rank": 4,
-        "id": 50760079,
-        "title": "Ask HN: What non-AI products are you working on?",
-        "url": "https://news.ycombinator.com/item?id=50760079",
-        "discussion_url": "https://news.ycombinator.com/item?id=50760079",
-        "site": "news.ycombinator.com",
-        "points": 78,
-        "comments": 102,
-        "author": "simonkk",
-        "age": "1d ago"
-      },
-      {
-        "rank": 5,
-        "id": 50716606,
-        "title": "Ask HN: Who is hiring? (December 2026)",
-        "url": "https://news.ycombinator.com/item?id=50716606",
-        "discussion_url": "https://news.ycombinator.com/item?id=50716606",
-        "site": "news.ycombinator.com",
-        "points": 235,
-        "comments": 277,
-        "author": "whoishiring",
-        "age": "3d ago"
+        "age": "4d ago"
       }
     ],
     "show": [
       {
         "rank": 1,
+        "id": 50776426,
+        "title": "Show HN: Ibex a C++ engine for Polars and standalone DSL",
+        "url": "https://ibexlang.org/polars.html",
+        "discussion_url": "https://news.ycombinator.com/item?id=50776426",
+        "site": "ibexlang.org",
+        "points": 13,
+        "comments": 6,
+        "author": "Bootvis",
+        "age": "2h ago"
+      },
+      {
+        "rank": 2,
+        "id": 50734761,
+        "title": "Show HN: Scene.p10node – A handbook of camera angles, shots and film technique",
+        "url": "https://scene.p10node.org/en",
+        "discussion_url": "https://news.ycombinator.com/item?id=50734761",
+        "site": "scene.p10node.org",
+        "points": 124,
+        "comments": 11,
+        "author": "pierreneter",
+        "age": "3d ago"
+      },
+      {
+        "rank": 3,
         "id": 50772972,
         "title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
         "url": "https://github.com/microtun/microtun-boot",
         "discussion_url": "https://news.ycombinator.com/item?id=50772972",
         "site": "github.com",
-        "points": 22,
-        "comments": 7,
+        "points": 72,
+        "comments": 21,
         "author": "dpeckett",
-        "age": "2h ago"
-      },
-      {
-        "rank": 2,
-        "id": 50773645,
-        "title": "Show HN: Nearleaf – one note on phone, Mac and web, encrypted before it syncs",
-        "url": "https://app.nearleaf.page",
-        "discussion_url": "https://news.ycombinator.com/item?id=50773645",
-        "site": "app.nearleaf.page",
-        "points": 3,
-        "comments": 0,
-        "author": "staticvardev",
-        "age": "1h ago"
-      },
-      {
-        "rank": 3,
-        "id": 50762625,
-        "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
-        "url": "https://github.com/weavon/weavon",
-        "discussion_url": "https://news.ycombinator.com/item?id=50762625",
-        "site": "github.com",
-        "points": 331,
-        "comments": 146,
-        "author": "deyvium",
-        "age": "23h ago"
+        "age": "8h ago"
       },
       {
         "rank": 4,
-        "id": 50772511,
-        "title": "Show HN: A universal CLI for image, video, and audio generation",
-        "url": "https://img-cli.dev/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50772511",
-        "site": "img-cli.dev",
-        "points": 4,
-        "comments": 0,
-        "author": "djyde",
-        "age": "3h ago"
-      },
-      {
-        "rank": 5,
         "id": 50771404,
         "title": "Show HN: GitVolt 2.0, rewritten using GPUI for massive performance improvements",
         "url": "https://gitvolt.com/",
         "discussion_url": "https://news.ycombinator.com/item?id=50771404",
         "site": "gitvolt.com",
-        "points": 6,
+        "points": 12,
         "comments": 0,
         "author": "francislavoie",
-        "age": "7h ago"
+        "age": "12h ago"
+      },
+      {
+        "rank": 5,
+        "id": 50762625,
+        "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+        "url": "https://github.com/weavon/weavon",
+        "discussion_url": "https://news.ycombinator.com/item?id=50762625",
+        "site": "github.com",
+        "points": 335,
+        "comments": 155,
+        "author": "deyvium",
+        "age": "1d ago"
       }
     ]
   }
