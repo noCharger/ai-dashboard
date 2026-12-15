@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-15T01:07:33Z",
+  "generated": "2026-12-15T02:57:23Z",
   "models": {
     "trending": [
       {
         "rank": 1,
         "name": "Qwen/Qwen4-35B-A3B",
         "org": "Qwen",
-        "trending_score": 1948,
+        "trending_score": 1936,
         "downloads": 313071,
-        "likes": 9615,
+        "likes": 9647,
         "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
         "tags": [
           "transformers",
@@ -23,9 +23,9 @@
         "rank": 2,
         "name": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
         "org": "deepseek-ai",
-        "trending_score": 1810,
+        "trending_score": 1914,
         "downloads": 0,
-        "likes": 1987,
+        "likes": 2116,
         "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
         "tags": [
           "transformers",
@@ -40,9 +40,9 @@
         "rank": 3,
         "name": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
         "org": "AtomicChat",
-        "trending_score": 930.9999999999999,
+        "trending_score": 931.6999999999999,
         "downloads": 11152849,
-        "likes": 3625,
+        "likes": 3644,
         "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
         "tags": [
           "gguf",
@@ -55,28 +55,11 @@
       },
       {
         "rank": 4,
-        "name": "unsloth/Qwen4-35B-A3B-GGUF",
-        "org": "unsloth",
-        "trending_score": 901,
-        "downloads": 30442817,
-        "likes": 3885,
-        "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-        "tags": [
-          "gguf",
-          "unsloth",
-          "qwen",
-          "qwen4_moe",
-          "image-text-to-text"
-        ],
-        "rank_change": null
-      },
-      {
-        "rank": 5,
         "name": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
         "org": "ISTA-DASLab",
-        "trending_score": 896,
+        "trending_score": 894,
         "downloads": 4500767,
-        "likes": 2172,
+        "likes": 2185,
         "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
         "tags": [
           "gguf",
@@ -84,6 +67,23 @@
           "rco",
           "quantization",
           "mixed-precision"
+        ],
+        "rank_change": null
+      },
+      {
+        "rank": 5,
+        "name": "unsloth/Qwen4-35B-A3B-GGUF",
+        "org": "unsloth",
+        "trending_score": 885,
+        "downloads": 30442817,
+        "likes": 3893,
+        "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+        "tags": [
+          "gguf",
+          "unsloth",
+          "qwen",
+          "qwen4_moe",
+          "image-text-to-text"
         ],
         "rank_change": null
       }
@@ -311,7 +311,7 @@
         "name": "heygen-com/hyperframes",
         "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
         "url": "https://github.com/heygen-com/hyperframes",
-        "stars": 104227,
+        "stars": 104539,
         "stars_delta": 1514,
         "language": "TypeScript",
         "language_color": "#3178c6"
@@ -321,7 +321,7 @@
         "name": "mksglu/context-mode",
         "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemin",
         "url": "https://github.com/mksglu/context-mode",
-        "stars": 40328,
+        "stars": 40403,
         "stars_delta": 1527,
         "language": "JavaScript",
         "language_color": "#f1e05a"
@@ -331,7 +331,7 @@
         "name": "abhinavxd/libredesk",
         "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
         "url": "https://github.com/abhinavxd/libredesk",
-        "stars": 4971,
+        "stars": 5025,
         "stars_delta": 768,
         "language": "Go",
         "language_color": "#00ADD8"
@@ -341,7 +341,7 @@
         "name": "horizon-rust/horizon",
         "description": "Minecraft 26.3 rewritten in Rust.",
         "url": "https://github.com/horizon-rust/horizon",
-        "stars": 12915,
+        "stars": 13022,
         "stars_delta": 85,
         "language": "Rust",
         "language_color": "#dea584"
@@ -351,7 +351,7 @@
         "name": "openai/skills",
         "description": "Skills Catalog for Codex",
         "url": "https://github.com/openai/skills",
-        "stars": 29864,
+        "stars": 29920,
         "stars_delta": 95,
         "language": "Python",
         "language_color": "#3572A5"
@@ -363,7 +363,7 @@
         "name": "magnitudedev/magnitude",
         "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
         "url": "https://github.com/magnitudedev/magnitude",
-        "stars": 19656,
+        "stars": 19707,
         "stars_delta": 8440,
         "language": "Rust",
         "language_color": "#dea584"
@@ -373,7 +373,7 @@
         "name": "mksglu/context-mode",
         "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemin",
         "url": "https://github.com/mksglu/context-mode",
-        "stars": 40327,
+        "stars": 40403,
         "stars_delta": 4998,
         "language": "JavaScript",
         "language_color": "#f1e05a"
@@ -383,7 +383,7 @@
         "name": "langbot-app/LangBot",
         "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Int",
         "url": "https://github.com/langbot-app/LangBot",
-        "stars": 24761,
+        "stars": 24797,
         "stars_delta": 5089,
         "language": "Python",
         "language_color": "#3572A5"
@@ -393,7 +393,7 @@
         "name": "RinDig/icm-architect",
         "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
         "url": "https://github.com/RinDig/icm-architect",
-        "stars": 12412,
+        "stars": 12433,
         "stars_delta": 4326,
         "language": "Python",
         "language_color": "#3572A5"
@@ -403,7 +403,7 @@
         "name": "BitterSecurity/Decepticon",
         "description": "Autonomous Hacking Agent for Red Team",
         "url": "https://github.com/BitterSecurity/Decepticon",
-        "stars": 13961,
+        "stars": 14076,
         "stars_delta": 4770,
         "language": "Python",
         "language_color": "#3572A5"
@@ -415,7 +415,7 @@
         "name": "BaaRai/ARTEX",
         "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
         "url": "https://github.com/BaaRai/ARTEX",
-        "stars": 41625,
+        "stars": 41715,
         "stars_delta": 38397,
         "language": "Go",
         "language_color": "#00ADD8"
@@ -425,7 +425,7 @@
         "name": "elementalsouls/Claude-BugHunter",
         "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identi",
         "url": "https://github.com/elementalsouls/Claude-BugHunter",
-        "stars": 38438,
+        "stars": 38454,
         "stars_delta": 32907,
         "language": "Python",
         "language_color": "#3572A5"
@@ -435,7 +435,7 @@
         "name": "p-e-w/heretic",
         "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
         "url": "https://github.com/p-e-w/heretic",
-        "stars": 47153,
+        "stars": 47162,
         "stars_delta": 6743,
         "language": "Python",
         "language_color": "#3572A5"
@@ -445,7 +445,7 @@
         "name": "google-labs-code/stitch-skills",
         "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude C",
         "url": "https://github.com/google-labs-code/stitch-skills",
-        "stars": 18107,
+        "stars": 18111,
         "stars_delta": 9400,
         "language": "TypeScript",
         "language_color": "#3178c6"
@@ -455,7 +455,7 @@
         "name": "mvanhorn/last30days-skill",
         "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
         "url": "https://github.com/mvanhorn/last30days-skill",
-        "stars": 84470,
+        "stars": 84488,
         "stars_delta": 17116,
         "language": "Python",
         "language_color": "#3572A5"
@@ -523,21 +523,6 @@
     "hf_trending": [
       {
         "rank": 1,
-        "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
-        "authors": [
-          "Zezi Zeng",
-          "Yuke Zhao",
-          "Muzhao Tian"
-        ],
-        "url": "https://huggingface.co/papers/2612.02442",
-        "categories": [],
-        "upvotes": 120,
-        "published": "2026-11-30",
-        "github_repo": "https://github.com/microsoft/FreeHand",
-        "github_stars": 11622
-      },
-      {
-        "rank": 2,
         "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
         "authors": [
           "Zekai Zhang",
@@ -550,6 +535,21 @@
         "published": "2026-12-08",
         "github_repo": "https://github.com/QwenLM/Qwen-SVG",
         "github_stars": 3231
+      },
+      {
+        "rank": 2,
+        "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+        "authors": [
+          "Zezi Zeng",
+          "Yuke Zhao",
+          "Muzhao Tian"
+        ],
+        "url": "https://huggingface.co/papers/2612.02442",
+        "categories": [],
+        "upvotes": 120,
+        "published": "2026-11-30",
+        "github_repo": "https://github.com/microsoft/FreeHand",
+        "github_stars": 11837
       },
       {
         "rank": 3,
@@ -679,51 +679,51 @@
     "top": [
       {
         "rank": 1,
+        "id": 50899404,
+        "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+        "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50899404",
+        "site": "simonwillison.net",
+        "points": 170,
+        "comments": 69,
+        "author": "bigwheels",
+        "age": "2h ago"
+      },
+      {
+        "rank": 2,
         "id": 50895017,
         "title": "Skydive",
         "url": "https://openai.com/index/meet-skydive/",
         "discussion_url": "https://news.ycombinator.com/item?id=50895017",
         "site": "openai.com",
-        "points": 1003,
-        "comments": 952,
+        "points": 1120,
+        "comments": 1015,
         "author": "amima",
-        "age": "6h ago"
+        "age": "7h ago"
       },
       {
-        "rank": 2,
+        "rank": 3,
         "id": 50889013,
         "title": "DeepSeek-v4.1-Flash-1214",
         "url": "https://api-docs.deepseek.com/zh-cn/updates/",
         "discussion_url": "https://news.ycombinator.com/item?id=50889013",
         "site": "api-docs.deepseek.com",
-        "points": 1858,
-        "comments": 802,
+        "points": 1922,
+        "comments": 823,
         "author": "dares2573",
-        "age": "12h ago"
+        "age": "14h ago"
       },
       {
-        "rank": 3,
+        "rank": 4,
         "id": 50895419,
         "title": "Technical Review at Oxide",
         "url": "https://rfd.shared.oxide.computer/rfd/0801",
         "discussion_url": "https://news.ycombinator.com/item?id=50895419",
         "site": "rfd.shared.oxide.computer",
-        "points": 155,
-        "comments": 43,
+        "points": 212,
+        "comments": 64,
         "author": "steveklabnik",
-        "age": "5h ago"
-      },
-      {
-        "rank": 4,
-        "id": 50897197,
-        "title": "Unauthorized access to the information system of France's Ministry of Finance",
-        "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50897197",
-        "site": "presse.economie.gouv.fr",
-        "points": 113,
-        "comments": 20,
-        "author": "LelouBil",
-        "age": "3h ago"
+        "age": "7h ago"
       },
       {
         "rank": 5,
@@ -732,10 +732,10 @@
         "url": "https://github.com/ds-kimi/keytremor",
         "discussion_url": "https://news.ycombinator.com/item?id=50896804",
         "site": "github.com",
-        "points": 160,
-        "comments": 57,
+        "points": 202,
+        "comments": 70,
         "author": "daRealDodo",
-        "age": "4h ago"
+        "age": "6h ago"
       }
     ],
     "ask": [
@@ -746,10 +746,10 @@
         "url": "https://news.ycombinator.com/item?id=50890747",
         "discussion_url": "https://news.ycombinator.com/item?id=50890747",
         "site": "news.ycombinator.com",
-        "points": 511,
-        "comments": 640,
+        "points": 555,
+        "comments": 660,
         "author": "JacquesLRB",
-        "age": "10h ago"
+        "age": "12h ago"
       },
       {
         "rank": 2,
@@ -759,7 +759,7 @@
         "discussion_url": "https://news.ycombinator.com/item?id=50880426",
         "site": "news.ycombinator.com",
         "points": 369,
-        "comments": 1240,
+        "comments": 1241,
         "author": "david927",
         "age": "1d ago"
       },
@@ -770,8 +770,8 @@
         "url": "https://news.ycombinator.com/item?id=50876124",
         "discussion_url": "https://news.ycombinator.com/item?id=50876124",
         "site": "news.ycombinator.com",
-        "points": 457,
-        "comments": 508,
+        "points": 459,
+        "comments": 509,
         "author": "adriancooney",
         "age": "1d ago"
       },
@@ -782,8 +782,8 @@
         "url": "https://news.ycombinator.com/item?id=50872798",
         "discussion_url": "https://news.ycombinator.com/item?id=50872798",
         "site": "news.ycombinator.com",
-        "points": 689,
-        "comments": 1310,
+        "points": 690,
+        "comments": 1311,
         "author": "joddystreet",
         "age": "1d ago"
       },
@@ -794,10 +794,10 @@
         "url": "https://news.ycombinator.com/item?id=50897772",
         "discussion_url": "https://news.ycombinator.com/item?id=50897772",
         "site": "news.ycombinator.com",
-        "points": 4,
+        "points": 5,
         "comments": 8,
         "author": "chfritz",
-        "age": "3h ago"
+        "age": "5h ago"
       }
     ],
     "show": [
@@ -808,22 +808,22 @@
         "url": "https://github.com/gradiated/grad",
         "discussion_url": "https://news.ycombinator.com/item?id=50893397",
         "site": "github.com",
-        "points": 154,
-        "comments": 15,
+        "points": 163,
+        "comments": 16,
         "author": "james_impliu",
-        "age": "7h ago"
+        "age": "9h ago"
       },
       {
         "rank": 2,
-        "id": 50898976,
-        "title": "Show HN: Inflation Town – how money,supply and policy drive inflation",
-        "url": "https://noisehuntlab.com/lab/inflation-town/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50898976",
-        "site": "noisehuntlab.com",
-        "points": 3,
+        "id": 50900000,
+        "title": "Show HN: FlickPill – Floating window switcher for Mac (mouse and remote touch)",
+        "url": "https://flickpill.infyniclick.com",
+        "discussion_url": "https://news.ycombinator.com/item?id=50900000",
+        "site": "flickpill.infyniclick.com",
+        "points": 2,
         "comments": 0,
-        "author": "pankajti",
-        "age": "1h ago"
+        "author": "yeelone",
+        "age": "53m ago"
       },
       {
         "rank": 3,
@@ -832,34 +832,34 @@
         "url": "https://bbodi.github.io/pomarlang/",
         "discussion_url": "https://news.ycombinator.com/item?id=50891170",
         "site": "bbodi.github.io",
-        "points": 54,
-        "comments": 61,
+        "points": 55,
+        "comments": 62,
         "author": "bbodi",
-        "age": "9h ago"
+        "age": "11h ago"
       },
       {
         "rank": 4,
-        "id": 50896840,
-        "title": "Show HN: IPv4 Explorer, every IPv4 address on one zoomable map",
-        "url": "https://ipv4.dev.sarl/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50896840",
-        "site": "ipv4.dev.sarl",
-        "points": 9,
-        "comments": 1,
-        "author": "davibu",
-        "age": "4h ago"
+        "id": 50898976,
+        "title": "Show HN: Inflation Town – how money,supply and policy drive inflation",
+        "url": "https://noisehuntlab.com/lab/inflation-town/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50898976",
+        "site": "noisehuntlab.com",
+        "points": 8,
+        "comments": 0,
+        "author": "pankajti",
+        "age": "3h ago"
       },
       {
         "rank": 5,
-        "id": 50890206,
-        "title": "Show HN: TabRetake – Re-record app demos from JSON using Playwright and FFmpeg",
-        "url": "https://github.com/gnawbit/tabretake",
-        "discussion_url": "https://news.ycombinator.com/item?id=50890206",
+        "id": 50899580,
+        "title": "Show HN: Orquesta-mesh – mesh as code for Claude Code, Codex and your own agents",
+        "url": "https://github.com/Getorquesta/orquesta-mesh",
+        "discussion_url": "https://news.ycombinator.com/item?id=50899580",
         "site": "github.com",
-        "points": 40,
-        "comments": 1,
-        "author": "gnawbit",
-        "age": "10h ago"
+        "points": 3,
+        "comments": 0,
+        "author": "opcastil11",
+        "age": "1h ago"
       }
     ]
   }
