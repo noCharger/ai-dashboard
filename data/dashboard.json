@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-14T06:50:37Z",
+  "generated": "2026-12-15T01:07:33Z",
   "models": {
     "trending": [
       {
         "rank": 1,
         "name": "Qwen/Qwen4-35B-A3B",
         "org": "Qwen",
-        "trending_score": 2147,
-        "downloads": 290818,
-        "likes": 9375,
+        "trending_score": 1948,
+        "downloads": 313071,
+        "likes": 9615,
         "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
         "tags": [
           "transformers",
@@ -21,45 +21,28 @@
       },
       {
         "rank": 2,
-        "name": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-        "org": "ISTA-DASLab",
-        "trending_score": 1020,
-        "downloads": 4099129,
-        "likes": 2113,
-        "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+        "name": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "org": "deepseek-ai",
+        "trending_score": 1810,
+        "downloads": 0,
+        "likes": 1987,
+        "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
         "tags": [
-          "gguf",
-          "gsq",
-          "rco",
-          "quantization",
-          "mixed-precision"
-        ],
-        "rank_change": null
-      },
-      {
-        "rank": 3,
-        "name": "unsloth/Qwen4-35B-A3B-GGUF",
-        "org": "unsloth",
-        "trending_score": 1003,
-        "downloads": 28462711,
-        "likes": 3786,
-        "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-        "tags": [
-          "gguf",
-          "unsloth",
-          "qwen",
-          "qwen4_moe",
+          "transformers",
+          "safetensors",
+          "deepseek_v41",
+          "text-generation",
           "image-text-to-text"
         ],
         "rank_change": null
       },
       {
-        "rank": 4,
+        "rank": 3,
         "name": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
         "org": "AtomicChat",
-        "trending_score": 982.0999999999999,
-        "downloads": 10046735,
-        "likes": 3502,
+        "trending_score": 930.9999999999999,
+        "downloads": 11152849,
+        "likes": 3625,
         "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
         "tags": [
           "gguf",
@@ -71,19 +54,36 @@
         "rank_change": null
       },
       {
-        "rank": 5,
-        "name": "ideogram-ai/Ideogram-4.6-dev",
-        "org": "ideogram-ai",
-        "trending_score": 768,
-        "downloads": 6432,
-        "likes": 1026,
-        "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+        "rank": 4,
+        "name": "unsloth/Qwen4-35B-A3B-GGUF",
+        "org": "unsloth",
+        "trending_score": 901,
+        "downloads": 30442817,
+        "likes": 3885,
+        "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
         "tags": [
-          "diffusers",
-          "safetensors",
-          "image-to-image",
-          "image-editing",
-          "text-to-image"
+          "gguf",
+          "unsloth",
+          "qwen",
+          "qwen4_moe",
+          "image-text-to-text"
+        ],
+        "rank_change": null
+      },
+      {
+        "rank": 5,
+        "name": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+        "org": "ISTA-DASLab",
+        "trending_score": 896,
+        "downloads": 4500767,
+        "likes": 2172,
+        "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+        "tags": [
+          "gguf",
+          "gsq",
+          "rco",
+          "quantization",
+          "mixed-precision"
         ],
         "rank_change": null
       }
@@ -308,53 +308,53 @@
     "daily": [
       {
         "rank": 1,
-        "name": "mksglu/context-mode",
-        "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemin",
-        "url": "https://github.com/mksglu/context-mode",
-        "stars": 39492,
-        "stars_delta": 1059,
-        "language": "JavaScript",
-        "language_color": "#f1e05a"
+        "name": "heygen-com/hyperframes",
+        "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+        "url": "https://github.com/heygen-com/hyperframes",
+        "stars": 104227,
+        "stars_delta": 1514,
+        "language": "TypeScript",
+        "language_color": "#3178c6"
       },
       {
         "rank": 2,
-        "name": "DietrichGebert/ponytail",
-        "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-        "url": "https://github.com/DietrichGebert/ponytail",
-        "stars": 212437,
-        "stars_delta": 1316,
+        "name": "mksglu/context-mode",
+        "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemin",
+        "url": "https://github.com/mksglu/context-mode",
+        "stars": 40328,
+        "stars_delta": 1527,
         "language": "JavaScript",
         "language_color": "#f1e05a"
       },
       {
         "rank": 3,
-        "name": "cloudflare/security-audit-skill",
-        "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-        "url": "https://github.com/cloudflare/security-audit-skill",
-        "stars": 87259,
-        "stars_delta": 820,
-        "language": "JavaScript",
-        "language_color": "#f1e05a"
+        "name": "abhinavxd/libredesk",
+        "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+        "url": "https://github.com/abhinavxd/libredesk",
+        "stars": 4971,
+        "stars_delta": 768,
+        "language": "Go",
+        "language_color": "#00ADD8"
       },
       {
         "rank": 4,
-        "name": "twobirdsfly/Hentai-Park",
-        "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, sub",
-        "url": "https://github.com/twobirdsfly/Hentai-Park",
-        "stars": 12863,
-        "stars_delta": 1646,
-        "language": "TypeScript",
-        "language_color": "#3178c6"
+        "name": "horizon-rust/horizon",
+        "description": "Minecraft 26.3 rewritten in Rust.",
+        "url": "https://github.com/horizon-rust/horizon",
+        "stars": 12915,
+        "stars_delta": 85,
+        "language": "Rust",
+        "language_color": "#dea584"
       },
       {
         "rank": 5,
-        "name": "koala73/worldmonitor",
-        "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-        "url": "https://github.com/koala73/worldmonitor",
-        "stars": 94424,
-        "stars_delta": 604,
-        "language": "TypeScript",
-        "language_color": "#3178c6"
+        "name": "openai/skills",
+        "description": "Skills Catalog for Codex",
+        "url": "https://github.com/openai/skills",
+        "stars": 29864,
+        "stars_delta": 95,
+        "language": "Python",
+        "language_color": "#3572A5"
       }
     ],
     "weekly": [
@@ -363,50 +363,50 @@
         "name": "magnitudedev/magnitude",
         "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
         "url": "https://github.com/magnitudedev/magnitude",
-        "stars": 19194,
-        "stars_delta": 8800,
+        "stars": 19656,
+        "stars_delta": 8440,
         "language": "Rust",
         "language_color": "#dea584"
       },
       {
         "rank": 2,
-        "name": "RinDig/icm-architect",
-        "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
-        "url": "https://github.com/RinDig/icm-architect",
-        "stars": 12090,
-        "stars_delta": 5251,
-        "language": "Python",
-        "language_color": "#3572A5"
+        "name": "mksglu/context-mode",
+        "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemin",
+        "url": "https://github.com/mksglu/context-mode",
+        "stars": 40327,
+        "stars_delta": 4998,
+        "language": "JavaScript",
+        "language_color": "#f1e05a"
       },
       {
         "rank": 3,
         "name": "langbot-app/LangBot",
         "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Int",
         "url": "https://github.com/langbot-app/LangBot",
-        "stars": 24562,
-        "stars_delta": 4981,
+        "stars": 24761,
+        "stars_delta": 5089,
         "language": "Python",
         "language_color": "#3572A5"
       },
       {
         "rank": 4,
-        "name": "mksglu/context-mode",
-        "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemin",
-        "url": "https://github.com/mksglu/context-mode",
-        "stars": 39488,
-        "stars_delta": 3596,
-        "language": "JavaScript",
-        "language_color": "#f1e05a"
+        "name": "RinDig/icm-architect",
+        "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+        "url": "https://github.com/RinDig/icm-architect",
+        "stars": 12412,
+        "stars_delta": 4326,
+        "language": "Python",
+        "language_color": "#3572A5"
       },
       {
         "rank": 5,
-        "name": "jesdga95/basalt",
-        "description": "Local inference engine optimized for NVIDIA Blackwell",
-        "url": "https://github.com/jesdga95/basalt",
-        "stars": 6889,
-        "stars_delta": 3397,
-        "language": "C++",
-        "language_color": "#f34b7d"
+        "name": "BitterSecurity/Decepticon",
+        "description": "Autonomous Hacking Agent for Red Team",
+        "url": "https://github.com/BitterSecurity/Decepticon",
+        "stars": 13961,
+        "stars_delta": 4770,
+        "language": "Python",
+        "language_color": "#3572A5"
       }
     ],
     "monthly": [
@@ -415,8 +415,8 @@
         "name": "BaaRai/ARTEX",
         "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
         "url": "https://github.com/BaaRai/ARTEX",
-        "stars": 40646,
-        "stars_delta": 37476,
+        "stars": 41625,
+        "stars_delta": 38397,
         "language": "Go",
         "language_color": "#00ADD8"
       },
@@ -425,38 +425,38 @@
         "name": "elementalsouls/Claude-BugHunter",
         "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identi",
         "url": "https://github.com/elementalsouls/Claude-BugHunter",
-        "stars": 38208,
-        "stars_delta": 32751,
+        "stars": 38438,
+        "stars_delta": 32907,
         "language": "Python",
         "language_color": "#3572A5"
       },
       {
         "rank": 3,
-        "name": "google-labs-code/stitch-skills",
-        "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude C",
-        "url": "https://github.com/google-labs-code/stitch-skills",
-        "stars": 18028,
-        "stars_delta": 9345,
-        "language": "TypeScript",
-        "language_color": "#3178c6"
-      },
-      {
-        "rank": 4,
         "name": "p-e-w/heretic",
         "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
         "url": "https://github.com/p-e-w/heretic",
-        "stars": 47052,
-        "stars_delta": 6723,
+        "stars": 47153,
+        "stars_delta": 6743,
         "language": "Python",
         "language_color": "#3572A5"
+      },
+      {
+        "rank": 4,
+        "name": "google-labs-code/stitch-skills",
+        "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude C",
+        "url": "https://github.com/google-labs-code/stitch-skills",
+        "stars": 18107,
+        "stars_delta": 9400,
+        "language": "TypeScript",
+        "language_color": "#3178c6"
       },
       {
         "rank": 5,
         "name": "mvanhorn/last30days-skill",
         "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
         "url": "https://github.com/mvanhorn/last30days-skill",
-        "stars": 84224,
-        "stars_delta": 16915,
+        "stars": 84470,
+        "stars_delta": 17116,
         "language": "Python",
         "language_color": "#3572A5"
       }
@@ -523,21 +523,6 @@
     "hf_trending": [
       {
         "rank": 1,
-        "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
-        "authors": [
-          "Zekai Zhang",
-          "Yanran Zhang",
-          "Shengming Yin"
-        ],
-        "url": "https://huggingface.co/papers/2612.15631",
-        "categories": [],
-        "upvotes": 72,
-        "published": "2026-12-08",
-        "github_repo": "https://github.com/QwenLM/Qwen-SVG",
-        "github_stars": 3142
-      },
-      {
-        "rank": 2,
         "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
         "authors": [
           "Zezi Zeng",
@@ -546,28 +531,28 @@
         ],
         "url": "https://huggingface.co/papers/2612.02442",
         "categories": [],
-        "upvotes": 119,
+        "upvotes": 120,
         "published": "2026-11-30",
         "github_repo": "https://github.com/microsoft/FreeHand",
-        "github_stars": 11363
+        "github_stars": 11622
+      },
+      {
+        "rank": 2,
+        "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+        "authors": [
+          "Zekai Zhang",
+          "Yanran Zhang",
+          "Shengming Yin"
+        ],
+        "url": "https://huggingface.co/papers/2612.15631",
+        "categories": [],
+        "upvotes": 82,
+        "published": "2026-12-08",
+        "github_repo": "https://github.com/QwenLM/Qwen-SVG",
+        "github_stars": 3231
       },
       {
         "rank": 3,
-        "title": "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming",
-        "authors": [
-          "Jintao Zhang",
-          "Kai Jiang",
-          "Jintao Chen"
-        ],
-        "url": "https://huggingface.co/papers/2612.05429",
-        "categories": [],
-        "upvotes": 209,
-        "published": "2026-12-02",
-        "github_repo": "https://github.com/shengshu-ai/Vidu-S3",
-        "github_stars": 1602
-      },
-      {
-        "rank": 4,
         "title": "OTel: Building Domain-Specialized Telecom LLM Foundations for Intelligent Networks",
         "authors": [
           "Farbod Tavakkoli",
@@ -579,7 +564,22 @@
         "upvotes": 0,
         "published": "2026-08-14",
         "github_repo": "https://github.com/farbodtavakkoli/OTel",
-        "github_stars": 1153
+        "github_stars": 1476
+      },
+      {
+        "rank": 4,
+        "title": "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming",
+        "authors": [
+          "Jintao Zhang",
+          "Kai Jiang",
+          "Jintao Chen"
+        ],
+        "url": "https://huggingface.co/papers/2612.05429",
+        "categories": [],
+        "upvotes": 198,
+        "published": "2026-12-02",
+        "github_repo": "https://github.com/shengshu-ai/Vidu-S3",
+        "github_stars": 1695
       },
       {
         "rank": 5,
@@ -591,10 +591,10 @@
         ],
         "url": "https://huggingface.co/papers/2610.14224",
         "categories": [],
-        "upvotes": 82,
+        "upvotes": 83,
         "published": "2026-10-08",
         "github_repo": "https://github.com/google-research/harness2",
-        "github_stars": 28506
+        "github_stars": 28796
       }
     ],
     "arxiv_recent": [
@@ -679,187 +679,187 @@
     "top": [
       {
         "rank": 1,
-        "id": 50883914,
-        "title": "Young viewers are losing interest in AI-made content",
-        "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50883914",
-        "site": "kidscreen.com",
-        "points": 368,
-        "comments": 425,
-        "author": "randycupertino",
-        "age": "5h ago"
-      },
-      {
-        "rank": 2,
-        "id": 50883369,
-        "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
-        "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
-        "discussion_url": "https://news.ycombinator.com/item?id=50883369",
-        "site": "nvd.nist.gov",
-        "points": 229,
-        "comments": 79,
-        "author": "cyphar",
+        "id": 50895017,
+        "title": "Skydive",
+        "url": "https://openai.com/index/meet-skydive/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50895017",
+        "site": "openai.com",
+        "points": 1003,
+        "comments": 952,
+        "author": "amima",
         "age": "6h ago"
       },
       {
+        "rank": 2,
+        "id": 50889013,
+        "title": "DeepSeek-v4.1-Flash-1214",
+        "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50889013",
+        "site": "api-docs.deepseek.com",
+        "points": 1858,
+        "comments": 802,
+        "author": "dares2573",
+        "age": "12h ago"
+      },
+      {
         "rank": 3,
-        "id": 50882876,
-        "title": "I’m leaving Canonical and planning to support open source software in Namibia",
-        "url": "https://vurt.org/articles/leaving-canonical/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50882876",
-        "site": "vurt.org",
-        "points": 280,
-        "comments": 54,
-        "author": "lumpa",
-        "age": "7h ago"
+        "id": 50895419,
+        "title": "Technical Review at Oxide",
+        "url": "https://rfd.shared.oxide.computer/rfd/0801",
+        "discussion_url": "https://news.ycombinator.com/item?id=50895419",
+        "site": "rfd.shared.oxide.computer",
+        "points": 155,
+        "comments": 43,
+        "author": "steveklabnik",
+        "age": "5h ago"
       },
       {
         "rank": 4,
-        "id": 50880229,
-        "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
-        "url": "https://gravitylinux.org/blog/m4-release/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50880229",
-        "site": "gravitylinux.org",
-        "points": 464,
-        "comments": 207,
-        "author": "ADevWithAnIdea",
-        "age": "11h ago"
+        "id": 50897197,
+        "title": "Unauthorized access to the information system of France's Ministry of Finance",
+        "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50897197",
+        "site": "presse.economie.gouv.fr",
+        "points": 113,
+        "comments": 20,
+        "author": "LelouBil",
+        "age": "3h ago"
       },
       {
         "rank": 5,
-        "id": 50885734,
-        "title": "High Disruption WhatsApp Business API",
-        "url": "https://metastatus.com/whatsapp-business-api",
-        "discussion_url": "https://news.ycombinator.com/item?id=50885734",
-        "site": "metastatus.com",
-        "points": 19,
-        "comments": 12,
-        "author": "vickyonit",
-        "age": "1h ago"
+        "id": 50896804,
+        "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+        "url": "https://github.com/ds-kimi/keytremor",
+        "discussion_url": "https://news.ycombinator.com/item?id=50896804",
+        "site": "github.com",
+        "points": 160,
+        "comments": 57,
+        "author": "daRealDodo",
+        "age": "4h ago"
       }
     ],
     "ask": [
       {
         "rank": 1,
+        "id": 50890747,
+        "title": "Ask HN: How do you deal with AI anxiety?",
+        "url": "https://news.ycombinator.com/item?id=50890747",
+        "discussion_url": "https://news.ycombinator.com/item?id=50890747",
+        "site": "news.ycombinator.com",
+        "points": 511,
+        "comments": 640,
+        "author": "JacquesLRB",
+        "age": "10h ago"
+      },
+      {
+        "rank": 2,
         "id": 50880426,
         "title": "Ask HN: What are you working on? (December 2026)",
         "url": "https://news.ycombinator.com/item?id=50880426",
         "discussion_url": "https://news.ycombinator.com/item?id=50880426",
         "site": "news.ycombinator.com",
-        "points": 233,
-        "comments": 756,
+        "points": 369,
+        "comments": 1240,
         "author": "david927",
-        "age": "10h ago"
+        "age": "1d ago"
       },
       {
-        "rank": 2,
+        "rank": 3,
         "id": 50876124,
         "title": "Ask HN: Best podcasts of 2026?",
         "url": "https://news.ycombinator.com/item?id=50876124",
         "discussion_url": "https://news.ycombinator.com/item?id=50876124",
         "site": "news.ycombinator.com",
-        "points": 297,
-        "comments": 366,
+        "points": 457,
+        "comments": 508,
         "author": "adriancooney",
-        "age": "17h ago"
+        "age": "1d ago"
       },
       {
-        "rank": 3,
+        "rank": 4,
         "id": 50872798,
         "title": "Ask HN: What are you optimistic about?",
         "url": "https://news.ycombinator.com/item?id=50872798",
         "discussion_url": "https://news.ycombinator.com/item?id=50872798",
         "site": "news.ycombinator.com",
-        "points": 642,
-        "comments": 1226,
+        "points": 689,
+        "comments": 1310,
         "author": "joddystreet",
         "age": "1d ago"
       },
       {
-        "rank": 4,
-        "id": 50885448,
-        "title": "MicroGPT.c",
-        "url": "https://news.ycombinator.com/item?id=50885448",
-        "discussion_url": "https://news.ycombinator.com/item?id=50885448",
-        "site": "news.ycombinator.com",
-        "points": 5,
-        "comments": 0,
-        "author": "drtauseefumar",
-        "age": "1h ago"
-      },
-      {
         "rank": 5,
-        "id": 50865757,
-        "title": "Ask HN: What are your favorite niche books?",
-        "url": "https://news.ycombinator.com/item?id=50865757",
-        "discussion_url": "https://news.ycombinator.com/item?id=50865757",
+        "id": 50897772,
+        "title": "Ask HN: What word to use for \"old\" agents now?",
+        "url": "https://news.ycombinator.com/item?id=50897772",
+        "discussion_url": "https://news.ycombinator.com/item?id=50897772",
         "site": "news.ycombinator.com",
-        "points": 470,
-        "comments": 515,
-        "author": "Rocka24",
-        "age": "1d ago"
+        "points": 4,
+        "comments": 8,
+        "author": "chfritz",
+        "age": "3h ago"
       }
     ],
     "show": [
       {
         "rank": 1,
-        "id": 50854572,
-        "title": "Show HN: A logic puzzle game where you guide lasers with mirrors and portals",
-        "url": "https://lasergrid.app/?from=rd-hn2",
-        "discussion_url": "https://news.ycombinator.com/item?id=50854572",
-        "site": "lasergrid.app",
-        "points": 38,
-        "comments": 19,
-        "author": "tommygamedev",
-        "age": "2d ago"
+        "id": 50893397,
+        "title": "Show HN: Grad – open-source post-training stack for developers",
+        "url": "https://github.com/gradiated/grad",
+        "discussion_url": "https://news.ycombinator.com/item?id=50893397",
+        "site": "github.com",
+        "points": 154,
+        "comments": 15,
+        "author": "james_impliu",
+        "age": "7h ago"
       },
       {
         "rank": 2,
-        "id": 50809004,
-        "title": "Show HN: A mashup between array-oriented lang and Korean Hangul",
-        "url": "https://garo-lang.interjectedfuture.com/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50809004",
-        "site": "garo-lang.interjectedfuture.com",
-        "points": 108,
-        "comments": 40,
-        "author": "iamwil",
-        "age": "5d ago"
+        "id": 50898976,
+        "title": "Show HN: Inflation Town – how money,supply and policy drive inflation",
+        "url": "https://noisehuntlab.com/lab/inflation-town/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50898976",
+        "site": "noisehuntlab.com",
+        "points": 3,
+        "comments": 0,
+        "author": "pankajti",
+        "age": "1h ago"
       },
       {
         "rank": 3,
-        "id": 50885345,
-        "title": "Show HN: Just Dashboard – a self-hosted control panel for a single Linux server",
-        "url": "https://github.com/JustDashboard/Just-Dashboard",
-        "discussion_url": "https://news.ycombinator.com/item?id=50885345",
-        "site": "github.com",
-        "points": 3,
-        "comments": 0,
-        "author": "Wayy10",
-        "age": "2h ago"
+        "id": 50891170,
+        "title": "Show HN: Pomar – Small, fast compiling, system programming language",
+        "url": "https://bbodi.github.io/pomarlang/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50891170",
+        "site": "bbodi.github.io",
+        "points": 54,
+        "comments": 61,
+        "author": "bbodi",
+        "age": "9h ago"
       },
       {
         "rank": 4,
-        "id": 50885318,
-        "title": "Show HN: CandidDrop – QR event photo collector with selfie face search",
-        "url": "https://candiddrop.com",
-        "discussion_url": "https://news.ycombinator.com/item?id=50885318",
-        "site": "candiddrop.com",
-        "points": 2,
-        "comments": 0,
-        "author": "mofakhri",
-        "age": "2h ago"
+        "id": 50896840,
+        "title": "Show HN: IPv4 Explorer, every IPv4 address on one zoomable map",
+        "url": "https://ipv4.dev.sarl/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50896840",
+        "site": "ipv4.dev.sarl",
+        "points": 9,
+        "comments": 1,
+        "author": "davibu",
+        "age": "4h ago"
       },
       {
         "rank": 5,
-        "id": 50884005,
-        "title": "Show HN: SuggestAPI – The discovery layer for modern commerce",
-        "url": "https://www.suggestapi.com/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50884005",
-        "site": "suggestapi.com",
-        "points": 4,
+        "id": 50890206,
+        "title": "Show HN: TabRetake – Re-record app demos from JSON using Playwright and FFmpeg",
+        "url": "https://github.com/gnawbit/tabretake",
+        "discussion_url": "https://news.ycombinator.com/item?id=50890206",
+        "site": "github.com",
+        "points": 40,
         "comments": 1,
-        "author": "cbo5",
-        "age": "5h ago"
+        "author": "gnawbit",
+        "age": "10h ago"
       }
     ]
   }
