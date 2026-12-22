@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-22T13:45:07Z",
+  "generated": "2026-12-22T19:43:37Z",
   "models": {
     "trending": [
       {
         "rank": 1,
         "name": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
         "org": "mistralai",
-        "trending_score": 2025,
+        "trending_score": 2068,
         "downloads": 29753,
-        "likes": 2309,
+        "likes": 2360,
         "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
         "tags": [
           "vLLM",
@@ -21,28 +21,11 @@
       },
       {
         "rank": 2,
-        "name": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-        "org": "deepseek-ai",
-        "trending_score": 1330,
-        "downloads": 152991,
-        "likes": 4625,
-        "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-        "tags": [
-          "transformers",
-          "safetensors",
-          "deepseek_v41",
-          "text-generation",
-          "image-text-to-text"
-        ],
-        "rank_change": null
-      },
-      {
-        "rank": 3,
         "name": "meta-models/Muse-Glimmer-1.5-30B",
         "org": "meta-models",
-        "trending_score": 1221,
+        "trending_score": 1261,
         "downloads": 36579,
-        "likes": 1402,
+        "likes": 1448,
         "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
         "tags": [
           "transformers",
@@ -54,12 +37,29 @@
         "rank_change": null
       },
       {
+        "rank": 3,
+        "name": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "org": "deepseek-ai",
+        "trending_score": 1236,
+        "downloads": 152991,
+        "likes": 4665,
+        "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "tags": [
+          "transformers",
+          "safetensors",
+          "deepseek_v41",
+          "text-generation",
+          "image-text-to-text"
+        ],
+        "rank_change": null
+      },
+      {
         "rank": 4,
         "name": "Qwen/Qwen4-35B-A3B",
         "org": "Qwen",
-        "trending_score": 884,
+        "trending_score": 872,
         "downloads": 475674,
-        "likes": 11193,
+        "likes": 11252,
         "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
         "tags": [
           "transformers",
@@ -74,9 +74,9 @@
         "rank": 5,
         "name": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
         "org": "nvidia",
-        "trending_score": 639,
+        "trending_score": 663,
         "downloads": 11344,
-        "likes": 787,
+        "likes": 815,
         "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
         "tags": [
           "transformers",
@@ -311,7 +311,7 @@
         "name": "NVIDIA/NOCA",
         "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
         "url": "https://github.com/NVIDIA/NOCA",
-        "stars": 7440,
+        "stars": 8223,
         "stars_delta": 2494,
         "language": "Python",
         "language_color": "#3572A5"
@@ -321,7 +321,7 @@
         "name": "google/GNM",
         "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
         "url": "https://github.com/google/GNM",
-        "stars": 7773,
+        "stars": 8082,
         "stars_delta": 2300,
         "language": "Python",
         "language_color": "#3572A5"
@@ -331,7 +331,7 @@
         "name": "deepseek-ai/3FS",
         "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
         "url": "https://github.com/deepseek-ai/3FS",
-        "stars": 11949,
+        "stars": 12057,
         "stars_delta": 568,
         "language": "C++",
         "language_color": "#f34b7d"
@@ -341,7 +341,7 @@
         "name": "kalil0321/reverse-api-engineer",
         "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
         "url": "https://github.com/kalil0321/reverse-api-engineer",
-        "stars": 7083,
+        "stars": 7518,
         "stars_delta": 457,
         "language": "Python",
         "language_color": "#3572A5"
@@ -351,7 +351,7 @@
         "name": "google/skills",
         "description": "Agent Skills for Google products and technologies",
         "url": "https://github.com/google/skills",
-        "stars": 26550,
+        "stars": 26648,
         "stars_delta": 109,
         "language": "Python",
         "language_color": "#3572A5"
@@ -363,7 +363,7 @@
         "name": "Leonxlnx/cinetic",
         "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
         "url": "https://github.com/Leonxlnx/cinetic",
-        "stars": 9924,
+        "stars": 10250,
         "stars_delta": 6203,
         "language": "TypeScript",
         "language_color": "#3178c6"
@@ -373,7 +373,7 @@
         "name": "openai/plugins",
         "description": "OpenAI Plugins",
         "url": "https://github.com/openai/plugins",
-        "stars": 12734,
+        "stars": 12766,
         "stars_delta": 3891,
         "language": "JavaScript",
         "language_color": "#f1e05a"
@@ -383,7 +383,7 @@
         "name": "shanraisshan/claude-code-best-practice",
         "description": "from vibe coding to agentic engineering - practice makes claude perfect",
         "url": "https://github.com/shanraisshan/claude-code-best-practice",
-        "stars": 75018,
+        "stars": 75130,
         "stars_delta": 4857,
         "language": "HTML",
         "language_color": "#e34c26"
@@ -393,7 +393,7 @@
         "name": "BitterSecurity/Decepticon",
         "description": "Autonomous Hacking Agent for Red Team",
         "url": "https://github.com/BitterSecurity/Decepticon",
-        "stars": 22309,
+        "stars": 22518,
         "stars_delta": 8514,
         "language": "Python",
         "language_color": "#3572A5"
@@ -403,7 +403,7 @@
         "name": "deepseek-ai/3FS",
         "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
         "url": "https://github.com/deepseek-ai/3FS",
-        "stars": 11947,
+        "stars": 12057,
         "stars_delta": 830,
         "language": "C++",
         "language_color": "#f34b7d"
@@ -415,7 +415,7 @@
         "name": "BaaRai/ARTEX",
         "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
         "url": "https://github.com/BaaRai/ARTEX",
-        "stars": 49384,
+        "stars": 49651,
         "stars_delta": 34294,
         "language": "Go",
         "language_color": "#00ADD8"
@@ -425,7 +425,7 @@
         "name": "openai/plugins",
         "description": "OpenAI Plugins",
         "url": "https://github.com/openai/plugins",
-        "stars": 12734,
+        "stars": 12766,
         "stars_delta": 4655,
         "language": "JavaScript",
         "language_color": "#f1e05a"
@@ -435,7 +435,7 @@
         "name": "elementalsouls/Claude-BugHunter",
         "description": "A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identi",
         "url": "https://github.com/elementalsouls/Claude-BugHunter",
-        "stars": 40300,
+        "stars": 40363,
         "stars_delta": 25257,
         "language": "Python",
         "language_color": "#3572A5"
@@ -445,7 +445,7 @@
         "name": "p-e-w/heretic",
         "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
         "url": "https://github.com/p-e-w/heretic",
-        "stars": 49579,
+        "stars": 49603,
         "stars_delta": 7051,
         "language": "Python",
         "language_color": "#3572A5"
@@ -455,7 +455,7 @@
         "name": "stablyai/orca",
         "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
         "url": "https://github.com/stablyai/orca",
-        "stars": 204075,
+        "stars": 204614,
         "stars_delta": 70792,
         "language": "TypeScript",
         "language_color": "#3178c6"
@@ -549,7 +549,7 @@
         "upvotes": 84,
         "published": "2026-10-08",
         "github_repo": "https://github.com/google-research/harness2",
-        "github_stars": 31862
+        "github_stars": 32168
       },
       {
         "rank": 3,
@@ -579,7 +579,7 @@
         "upvotes": 286,
         "published": "2026-12-13",
         "github_repo": "https://github.com/DeepCybo-PhysAI/360-JEPA",
-        "github_stars": 1240
+        "github_stars": 1264
       },
       {
         "rank": 5,
@@ -680,77 +680,77 @@
     "top": [
       {
         "rank": 1,
-        "id": 51002442,
-        "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-        "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-        "discussion_url": "https://news.ycombinator.com/item?id=51002442",
-        "site": "comentr.com",
-        "points": 1001,
-        "comments": 265,
-        "author": "hoodied",
-        "age": "7h ago"
+        "id": 51008586,
+        "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+        "url": "https://mistral.ai/news/mistral-discovery/",
+        "discussion_url": "https://news.ycombinator.com/item?id=51008586",
+        "site": "mistral.ai",
+        "points": 824,
+        "comments": 167,
+        "author": "notfried",
+        "age": "3h ago"
       },
       {
         "rank": 2,
-        "id": 51004044,
-        "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-        "url": "https://news.ycombinator.com/item?id=51004044",
-        "discussion_url": "https://news.ycombinator.com/item?id=51004044",
+        "id": 51010756,
+        "title": "Ask HN: Are you going to stop using Claude at work?",
+        "url": "https://news.ycombinator.com/item?id=51010756",
+        "discussion_url": "https://news.ycombinator.com/item?id=51010756",
         "site": "news.ycombinator.com",
-        "points": 609,
-        "comments": 253,
-        "author": "pif",
-        "age": "4h ago"
+        "points": 191,
+        "comments": 148,
+        "author": "iamdamian",
+        "age": "1h ago"
       },
       {
         "rank": 3,
-        "id": 51005157,
-        "title": "Bosch launches official heat pump APIs for local and remote access",
-        "url": "https://developer.bosch-homecomfortgroup.com/",
-        "discussion_url": "https://news.ycombinator.com/item?id=51005157",
-        "site": "developer.bosch-homecomfortgroup.com",
-        "points": 74,
-        "comments": 37,
-        "author": "n03dic0de3",
-        "age": "2h ago"
+        "id": 51010736,
+        "title": "Cyberattack Forces Japan's Suntory to Halt Alcohol, Food Shipments",
+        "url": "https://japannews.yomiuri.co.jp/business/companies/20261211-363556/",
+        "discussion_url": "https://news.ycombinator.com/item?id=51010736",
+        "site": "japannews.yomiuri.co.jp",
+        "points": 79,
+        "comments": 26,
+        "author": "mushstory",
+        "age": "1h ago"
       },
       {
         "rank": 4,
-        "id": 50999227,
-        "title": "\"I can't give you that tokenizer\"",
-        "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
-        "discussion_url": "https://news.ycombinator.com/item?id=50999227",
-        "site": "claude.ai",
-        "points": 2397,
-        "comments": 675,
-        "author": "ubutler",
-        "age": "14h ago"
+        "id": 51006486,
+        "title": "Linux on Apple Silicon M1-M6",
+        "url": "https://aurorasilicon.org/",
+        "discussion_url": "https://news.ycombinator.com/item?id=51006486",
+        "site": "aurorasilicon.org",
+        "points": 565,
+        "comments": 470,
+        "author": "jgoyvaerts",
+        "age": "6h ago"
       },
       {
         "rank": 5,
-        "id": 51000839,
-        "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-        "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
-        "discussion_url": "https://news.ycombinator.com/item?id=51000839",
-        "site": "mutable.cc",
-        "points": 865,
-        "comments": 432,
-        "author": "0xbadcafebee",
-        "age": "11h ago"
+        "id": 51010508,
+        "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+        "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
+        "discussion_url": "https://news.ycombinator.com/item?id=51010508",
+        "site": "garygitton.com",
+        "points": 193,
+        "comments": 69,
+        "author": "garygitton",
+        "age": "1h ago"
       }
     ],
     "ask": [
       {
         "rank": 1,
-        "id": 51004044,
-        "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-        "url": "https://news.ycombinator.com/item?id=51004044",
-        "discussion_url": "https://news.ycombinator.com/item?id=51004044",
+        "id": 51010756,
+        "title": "Ask HN: Are you going to stop using Claude at work?",
+        "url": "https://news.ycombinator.com/item?id=51010756",
+        "discussion_url": "https://news.ycombinator.com/item?id=51010756",
         "site": "news.ycombinator.com",
-        "points": 609,
-        "comments": 253,
-        "author": "pif",
-        "age": "4h ago"
+        "points": 191,
+        "comments": 148,
+        "author": "iamdamian",
+        "age": "1h ago"
       },
       {
         "rank": 2,
@@ -759,108 +759,108 @@
         "url": "https://news.ycombinator.com/item?id=51002896",
         "discussion_url": "https://news.ycombinator.com/item?id=51002896",
         "site": "news.ycombinator.com",
-        "points": 629,
-        "comments": 298,
+        "points": 1069,
+        "comments": 451,
         "author": "fnoef",
-        "age": "6h ago"
+        "age": "12h ago"
       },
       {
         "rank": 3,
-        "id": 51002983,
-        "title": "I'm canceling my Anthropic Max subscription",
-        "url": "https://news.ycombinator.com/item?id=51002983",
-        "discussion_url": "https://news.ycombinator.com/item?id=51002983",
+        "id": 51010557,
+        "title": "Anthropic is speedrunning the \"trust\" problem",
+        "url": "https://news.ycombinator.com/item?id=51010557",
+        "discussion_url": "https://news.ycombinator.com/item?id=51010557",
         "site": "news.ycombinator.com",
-        "points": 684,
-        "comments": 179,
-        "author": "Can_K",
-        "age": "6h ago"
+        "points": 43,
+        "comments": 10,
+        "author": "bennydog224",
+        "age": "1h ago"
       },
       {
         "rank": 4,
-        "id": 51000903,
-        "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
-        "url": "https://news.ycombinator.com/item?id=51000903",
-        "discussion_url": "https://news.ycombinator.com/item?id=51000903",
+        "id": 51004044,
+        "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+        "url": "https://news.ycombinator.com/item?id=51004044",
+        "discussion_url": "https://news.ycombinator.com/item?id=51004044",
         "site": "news.ycombinator.com",
-        "points": 606,
-        "comments": 90,
-        "author": "epsteingpt",
-        "age": "11h ago"
+        "points": 1199,
+        "comments": 519,
+        "author": "pif",
+        "age": "10h ago"
       },
       {
         "rank": 5,
         "id": 51004152,
-        "title": "Astra Refuses to Write Code",
+        "title": "Astra refuses to write code",
         "url": "https://news.ycombinator.com/item?id=51004152",
         "discussion_url": "https://news.ycombinator.com/item?id=51004152",
         "site": "news.ycombinator.com",
-        "points": 112,
-        "comments": 51,
+        "points": 334,
+        "comments": 148,
         "author": "8lamaster8",
-        "age": "3h ago"
+        "age": "9h ago"
       }
     ],
     "show": [
       {
         "rank": 1,
-        "id": 50987780,
-        "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
-        "url": "https://sparcero.com/apis/eu-uk-exchanges/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50987780",
-        "site": "sparcero.com",
-        "points": 249,
-        "comments": 39,
-        "author": "janmo",
-        "age": "1d ago"
+        "id": 51010129,
+        "title": "Show HN: Paraph – Self-hosted Google Docs-style collaboration for Markdown",
+        "url": "https://github.com/mr-karan/paraph",
+        "discussion_url": "https://news.ycombinator.com/item?id=51010129",
+        "site": "github.com",
+        "points": 34,
+        "comments": 5,
+        "author": "mr-karan",
+        "age": "2h ago"
       },
       {
         "rank": 2,
-        "id": 51000025,
-        "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
-        "url": "https://mesmer.tools/free-tools/tts-generator",
-        "discussion_url": "https://news.ycombinator.com/item?id=51000025",
-        "site": "mesmer.tools",
-        "points": 205,
-        "comments": 43,
-        "author": "mesmertech",
-        "age": "12h ago"
+        "id": 51008514,
+        "title": "Show HN: Native macOS Immich App",
+        "url": "https://semblense.ricobeck.de",
+        "discussion_url": "https://news.ycombinator.com/item?id=51008514",
+        "site": "semblense.ricobeck.de",
+        "points": 65,
+        "comments": 20,
+        "author": "ricobecks",
+        "age": "3h ago"
       },
       {
         "rank": 3,
-        "id": 51001491,
-        "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
-        "url": "https://github.com/day50-dev/unrefuse",
-        "discussion_url": "https://news.ycombinator.com/item?id=51001491",
+        "id": 51011417,
+        "title": "Show HN: Lone Lisp, a Freestanding Lisp for Linux",
+        "url": "https://github.com/lone-lang/lone",
+        "discussion_url": "https://news.ycombinator.com/item?id=51011417",
         "site": "github.com",
-        "points": 106,
-        "comments": 12,
-        "author": "kristopolous",
-        "age": "10h ago"
+        "points": 7,
+        "comments": 1,
+        "author": "matheusmoreira",
+        "age": "44m ago"
       },
       {
         "rank": 4,
-        "id": 51005463,
-        "title": "Show HN: Grid Wrangler – keep Britain's power grid at 50 Hz (arcade game)",
-        "url": "https://gridalert.co.uk/grid-wrangler/play/",
-        "discussion_url": "https://news.ycombinator.com/item?id=51005463",
-        "site": "gridalert.co.uk",
-        "points": 3,
-        "comments": 0,
-        "author": "hmg-ocean",
+        "id": 51010356,
+        "title": "Show HN: Walk through Apple's first office",
+        "url": "https://www.designshippers.com/apple/#walk",
+        "discussion_url": "https://news.ycombinator.com/item?id=51010356",
+        "site": "designshippers.com",
+        "points": 14,
+        "comments": 1,
+        "author": "krm01",
         "age": "1h ago"
       },
       {
         "rank": 5,
-        "id": 51004418,
-        "title": "Show HN: Smartest Chess Country – Fast no-login chess ranked by country",
-        "url": "https://smartestchesscountry.vercel.app/",
-        "discussion_url": "https://news.ycombinator.com/item?id=51004418",
-        "site": "smartestchesscountry.vercel.app",
-        "points": 4,
-        "comments": 1,
-        "author": "Tarang21",
-        "age": "3h ago"
+        "id": 51006898,
+        "title": "Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control",
+        "url": "https://apollo.rokas.dev/",
+        "discussion_url": "https://news.ycombinator.com/item?id=51006898",
+        "site": "apollo.rokas.dev",
+        "points": 49,
+        "comments": 26,
+        "author": "prototo3",
+        "age": "5h ago"
       }
     ]
   }
