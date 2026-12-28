@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-28T08:57:53Z",
+  "generated": "2026-12-28T15:59:31Z",
   "models": {
     "trending": [
       {
         "rank": 1,
         "name": "zai-org/GLM-5.4",
         "org": "zai-org",
-        "trending_score": 900,
-        "downloads": 14124,
-        "likes": 1109,
+        "trending_score": 932,
+        "downloads": 16497,
+        "likes": 1147,
         "url": "https://huggingface.co/zai-org/GLM-5.4",
         "tags": [
           "transformers",
@@ -21,11 +21,28 @@
       },
       {
         "rank": 2,
+        "name": "TelegramMessenger/TinyASR",
+        "org": "TelegramMessenger",
+        "trending_score": 741,
+        "downloads": 0,
+        "likes": 942,
+        "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+        "tags": [
+          "tinyasr",
+          "safetensors",
+          "asr",
+          "automatic-speech-recognition",
+          "speech-recognition"
+        ],
+        "rank_change": null
+      },
+      {
+        "rank": 3,
         "name": "meta-models/Muse-Glimmer-1.5-30B",
         "org": "meta-models",
-        "trending_score": 749,
-        "downloads": 83905,
-        "likes": 2215,
+        "trending_score": 704,
+        "downloads": 90848,
+        "likes": 2247,
         "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
         "tags": [
           "transformers",
@@ -37,12 +54,12 @@
         "rank_change": null
       },
       {
-        "rank": 3,
+        "rank": 4,
         "name": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
         "org": "mistralai",
-        "trending_score": 669,
-        "downloads": 52407,
-        "likes": 2989,
+        "trending_score": 631,
+        "downloads": 55069,
+        "likes": 3017,
         "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
         "tags": [
           "vLLM",
@@ -54,12 +71,12 @@
         "rank_change": null
       },
       {
-        "rank": 4,
+        "rank": 5,
         "name": "Qwen/Qwen4-35B-A3B",
         "org": "Qwen",
-        "trending_score": 611,
-        "downloads": 567520,
-        "likes": 12026,
+        "trending_score": 603,
+        "downloads": 582664,
+        "likes": 12069,
         "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
         "tags": [
           "transformers",
@@ -67,23 +84,6 @@
           "qwen4_moe",
           "image-text-to-text",
           "license:apache-2.0"
-        ],
-        "rank_change": null
-      },
-      {
-        "rank": 5,
-        "name": "TelegramMessenger/TinyASR",
-        "org": "TelegramMessenger",
-        "trending_score": 588,
-        "downloads": 0,
-        "likes": 769,
-        "url": "https://huggingface.co/TelegramMessenger/TinyASR",
-        "tags": [
-          "tinyasr",
-          "safetensors",
-          "asr",
-          "automatic-speech-recognition",
-          "speech-recognition"
         ],
         "rank_change": null
       }
@@ -308,102 +308,102 @@
     "daily": [
       {
         "rank": 1,
-        "name": "Thysrael/Horizon",
-        "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-        "url": "https://github.com/Thysrael/Horizon",
-        "stars": 21862,
-        "stars_delta": 1579,
+        "name": "0x0funky/agent-sprite-forge",
+        "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+        "url": "https://github.com/0x0funky/agent-sprite-forge",
+        "stars": 10285,
+        "stars_delta": 1490,
         "language": "Python",
         "language_color": "#3572A5"
       },
       {
         "rank": 2,
-        "name": "0x0funky/agent-sprite-forge",
-        "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-        "url": "https://github.com/0x0funky/agent-sprite-forge",
-        "stars": 9741,
-        "stars_delta": 770,
+        "name": "Thysrael/Horizon",
+        "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+        "url": "https://github.com/Thysrael/Horizon",
+        "stars": 22321,
+        "stars_delta": 1851,
         "language": "Python",
         "language_color": "#3572A5"
       },
       {
         "rank": 3,
-        "name": "Panniantong/Agent-Reach",
-        "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-        "url": "https://github.com/Panniantong/Agent-Reach",
-        "stars": 127684,
-        "stars_delta": 1913,
-        "language": "Python",
-        "language_color": "#3572A5"
+        "name": "thisnick/agent-wechat",
+        "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+        "url": "https://github.com/thisnick/agent-wechat",
+        "stars": 3203,
+        "stars_delta": 873,
+        "language": "Rust",
+        "language_color": "#dea584"
       },
       {
         "rank": 4,
-        "name": "sergebulaev/linkedin-skills",
-        "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your ",
-        "url": "https://github.com/sergebulaev/linkedin-skills",
-        "stars": 8390,
-        "stars_delta": 675,
+        "name": "BitterSecurity/Decepticon",
+        "description": "Autonomous Hacking Agent for Red Team",
+        "url": "https://github.com/BitterSecurity/Decepticon",
+        "stars": 27242,
+        "stars_delta": 1547,
         "language": "Python",
         "language_color": "#3572A5"
       },
       {
         "rank": 5,
-        "name": "google/or-tools",
-        "description": "Google's Operations Research tools:",
-        "url": "https://github.com/google/or-tools",
-        "stars": 16199,
-        "stars_delta": 649,
-        "language": "C++",
-        "language_color": "#f34b7d"
+        "name": "NVIDIA/warp",
+        "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+        "url": "https://github.com/NVIDIA/warp",
+        "stars": 8513,
+        "stars_delta": 680,
+        "language": "Python",
+        "language_color": "#3572A5"
       }
     ],
     "weekly": [
       {
         "rank": 1,
-        "name": "google/GNM",
-        "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-        "url": "https://github.com/google/GNM",
-        "stars": 10831,
-        "stars_delta": 6797,
+        "name": "Thysrael/Horizon",
+        "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+        "url": "https://github.com/Thysrael/Horizon",
+        "stars": 22321,
+        "stars_delta": 4365,
         "language": "Python",
         "language_color": "#3572A5"
       },
       {
         "rank": 2,
-        "name": "openhackai/OpenHack",
-        "description": "The #1 Open Source Pentest Harness",
-        "url": "https://github.com/openhackai/OpenHack",
-        "stars": 6340,
-        "stars_delta": 3707,
-        "language": "TypeScript",
-        "language_color": "#3178c6"
+        "name": "google/GNM",
+        "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+        "url": "https://github.com/google/GNM",
+        "stars": 10949,
+        "stars_delta": 6797,
+        "language": "Python",
+        "language_color": "#3572A5"
       },
       {
         "rank": 3,
-        "name": "Leonxlnx/cinetic",
-        "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-        "url": "https://github.com/Leonxlnx/cinetic",
-        "stars": 14791,
-        "stars_delta": 8024,
-        "language": "TypeScript",
-        "language_color": "#3178c6"
+        "name": "kalil0321/reverse-api-engineer",
+        "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+        "url": "https://github.com/kalil0321/reverse-api-engineer",
+        "stars": 14475,
+        "stars_delta": 7331,
+        "language": "Python",
+        "language_color": "#3572A5"
       },
       {
         "rank": 4,
-        "name": "Thysrael/Horizon",
-        "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-        "url": "https://github.com/Thysrael/Horizon",
-        "stars": 21868,
-        "stars_delta": 4365,
-        "language": "Python",
-        "language_color": "#3572A5"
+        "name": "Leonxlnx/cinetic",
+        "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+        "url": "https://github.com/Leonxlnx/cinetic",
+        "stars": 15025,
+        "stars_delta": 8024,
+        "language": "TypeScript",
+        "language_color": "#3178c6"
       },
       {
         "rank": 5,
         "name": "deepseek-ai/3FS",
         "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
         "url": "https://github.com/deepseek-ai/3FS",
-        "stars": 13008,
+        "stars": 13029,
         "stars_delta": 2004,
         "language": "C++",
         "language_color": "#f34b7d"
@@ -412,41 +412,41 @@
     "monthly": [
       {
         "rank": 1,
-        "name": "BaaRai/ARTEX",
-        "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-        "url": "https://github.com/BaaRai/ARTEX",
-        "stars": 55557,
-        "stars_delta": 31941,
-        "language": "Go",
-        "language_color": "#00ADD8"
+        "name": "BitterSecurity/Decepticon",
+        "description": "Autonomous Hacking Agent for Red Team",
+        "url": "https://github.com/BitterSecurity/Decepticon",
+        "stars": 27244,
+        "stars_delta": 19962,
+        "language": "Python",
+        "language_color": "#3572A5"
       },
       {
         "rank": 2,
         "name": "jesdga95/basalt",
         "description": "Local inference engine optimized for NVIDIA Blackwell",
         "url": "https://github.com/jesdga95/basalt",
-        "stars": 10599,
+        "stars": 10676,
         "stars_delta": 8194,
         "language": "C++",
         "language_color": "#f34b7d"
       },
       {
         "rank": 3,
-        "name": "langbot-app/LangBot",
-        "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Int",
-        "url": "https://github.com/langbot-app/LangBot",
-        "stars": 27569,
-        "stars_delta": 8307,
-        "language": "Python",
-        "language_color": "#3572A5"
+        "name": "BaaRai/ARTEX",
+        "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+        "url": "https://github.com/BaaRai/ARTEX",
+        "stars": 56019,
+        "stars_delta": 31941,
+        "language": "Go",
+        "language_color": "#00ADD8"
       },
       {
         "rank": 4,
-        "name": "p-e-w/heretic",
-        "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
-        "url": "https://github.com/p-e-w/heretic",
-        "stars": 50139,
-        "stars_delta": 6906,
+        "name": "langbot-app/LangBot",
+        "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Int",
+        "url": "https://github.com/langbot-app/LangBot",
+        "stars": 27647,
+        "stars_delta": 8307,
         "language": "Python",
         "language_color": "#3572A5"
       },
@@ -455,7 +455,7 @@
         "name": "stablyai/orca",
         "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
         "url": "https://github.com/stablyai/orca",
-        "stars": 218484,
+        "stars": 219450,
         "stars_delta": 75708,
         "language": "TypeScript",
         "language_color": "#3178c6"
@@ -564,7 +564,7 @@
         "upvotes": 30,
         "published": "2026-12-06",
         "github_repo": "https://github.com/NVlabs/nanolize",
-        "github_stars": 4080
+        "github_stars": 4297
       },
       {
         "rank": 4,
@@ -579,7 +579,7 @@
         "upvotes": 83,
         "published": "2026-10-08",
         "github_repo": "https://github.com/google-research/harness2",
-        "github_stars": 33766
+        "github_stars": 33850
       },
       {
         "rank": 5,
@@ -594,7 +594,7 @@
         "upvotes": 92,
         "published": "2026-12-20",
         "github_repo": "https://github.com/MiG-NJU/MiniSkydive",
-        "github_stars": 1506
+        "github_stars": 1566
       }
     ],
     "arxiv_recent": [
@@ -680,27 +680,27 @@
     "top": [
       {
         "rank": 1,
-        "id": 51081074,
-        "title": "Writing Leads to Thinking",
-        "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
-        "discussion_url": "https://news.ycombinator.com/item?id=51081074",
-        "site": "historians.org",
-        "points": 329,
-        "comments": 82,
-        "author": "pavel_lishin",
-        "age": "5h ago"
+        "id": 51087429,
+        "title": "OpenSSH 10.7 Released",
+        "url": "https://www.openssh.org/releasenotes.html",
+        "discussion_url": "https://news.ycombinator.com/item?id=51087429",
+        "site": "openssh.org",
+        "points": 224,
+        "comments": 35,
+        "author": "hellcow",
+        "age": "2h ago"
       },
       {
         "rank": 2,
-        "id": 51080048,
-        "title": "M4 Max on Linux: up to 2.8× the battery life",
-        "url": "https://axxzywastaken.github.io/aurora-feed/",
-        "discussion_url": "https://news.ycombinator.com/item?id=51080048",
-        "site": "axxzywastaken.github.io",
-        "points": 467,
-        "comments": 250,
-        "author": "cwaffles",
-        "age": "8h ago"
+        "id": 51086663,
+        "title": "SomebodyGPT – Humans Replace AI",
+        "url": "https://somebodygpt.com/",
+        "discussion_url": "https://news.ycombinator.com/item?id=51086663",
+        "site": "somebodygpt.com",
+        "points": 222,
+        "comments": 112,
+        "author": "djbonka",
+        "age": "3h ago"
       },
       {
         "rank": 3,
@@ -709,34 +709,34 @@
         "url": "https://news.ycombinator.com/item?id=51083345",
         "discussion_url": "https://news.ycombinator.com/item?id=51083345",
         "site": "news.ycombinator.com",
-        "points": 71,
-        "comments": 30,
+        "points": 1701,
+        "comments": 681,
         "author": "eayurt",
-        "age": "1h ago"
+        "age": "8h ago"
       },
       {
         "rank": 4,
-        "id": 51074546,
-        "title": "Pulling up the ladder, locking down the future",
-        "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-        "discussion_url": "https://news.ycombinator.com/item?id=51074546",
-        "site": "joshstrange.com",
-        "points": 1430,
-        "comments": 614,
-        "author": "joshstrange",
-        "age": "17h ago"
+        "id": 51086990,
+        "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+        "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+        "discussion_url": "https://news.ycombinator.com/item?id=51086990",
+        "site": "events.ccc.de",
+        "points": 89,
+        "comments": 10,
+        "author": "ersinesen",
+        "age": "2h ago"
       },
       {
         "rank": 5,
-        "id": 51081476,
-        "title": "University of Arizona Systems Down After Cybersecurity Incident",
-        "url": "https://it.arizona.edu/incident",
-        "discussion_url": "https://news.ycombinator.com/item?id=51081476",
-        "site": "it.arizona.edu",
-        "points": 89,
-        "comments": 7,
-        "author": "ircompute",
-        "age": "5h ago"
+        "id": 51086611,
+        "title": "Anthropic is stealing researchers' work worldwide–and banning their accounts",
+        "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+        "discussion_url": "https://news.ycombinator.com/item?id=51086611",
+        "site": "twitter.com",
+        "points": 525,
+        "comments": 145,
+        "author": "helsinkiandrew",
+        "age": "3h ago"
       }
     ],
     "ask": [
@@ -747,10 +747,10 @@
         "url": "https://news.ycombinator.com/item?id=51083345",
         "discussion_url": "https://news.ycombinator.com/item?id=51083345",
         "site": "news.ycombinator.com",
-        "points": 71,
-        "comments": 30,
+        "points": 1701,
+        "comments": 681,
         "author": "eayurt",
-        "age": "1h ago"
+        "age": "8h ago"
       },
       {
         "rank": 2,
@@ -759,107 +759,107 @@
         "url": "https://news.ycombinator.com/item?id=51080177",
         "discussion_url": "https://news.ycombinator.com/item?id=51080177",
         "site": "news.ycombinator.com",
-        "points": 111,
-        "comments": 288,
+        "points": 190,
+        "comments": 505,
         "author": "cookiengineer",
-        "age": "7h ago"
+        "age": "14h ago"
       },
       {
         "rank": 3,
-        "id": 51083800,
-        "title": "Tell HN: Compute Is the New Oil",
-        "url": "https://news.ycombinator.com/item?id=51083800",
-        "discussion_url": "https://news.ycombinator.com/item?id=51083800",
+        "id": 51089024,
+        "title": "Ask HN: What are your low/no AI side projects?",
+        "url": "https://news.ycombinator.com/item?id=51089024",
+        "discussion_url": "https://news.ycombinator.com/item?id=51089024",
         "site": "news.ycombinator.com",
-        "points": 2,
-        "comments": 0,
-        "author": "aeroscissorz1",
-        "age": "37m ago"
+        "points": 5,
+        "comments": 1,
+        "author": "softwaredoug",
+        "age": "34m ago"
       },
       {
         "rank": 4,
-        "id": 51082303,
-        "title": "Ask HN: What does AI 2.0 look like?",
-        "url": "https://news.ycombinator.com/item?id=51082303",
-        "discussion_url": "https://news.ycombinator.com/item?id=51082303",
-        "site": "news.ycombinator.com",
-        "points": 12,
-        "comments": 19,
-        "author": "bmo-tech55",
-        "age": "3h ago"
-      },
-      {
-        "rank": 5,
         "id": 51073273,
         "title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
         "url": "https://news.ycombinator.com/item?id=51073273",
         "discussion_url": "https://news.ycombinator.com/item?id=51073273",
         "site": "news.ycombinator.com",
-        "points": 400,
-        "comments": 426,
+        "points": 427,
+        "comments": 441,
         "author": "joddystreet",
-        "age": "20h ago"
+        "age": "1d ago"
+      },
+      {
+        "rank": 5,
+        "id": 51061881,
+        "title": "Tell HN: Everyone is building something and no one is using anything",
+        "url": "https://news.ycombinator.com/item?id=51061881",
+        "discussion_url": "https://news.ycombinator.com/item?id=51061881",
+        "site": "news.ycombinator.com",
+        "points": 1880,
+        "comments": 1344,
+        "author": "thelamer",
+        "age": "2d ago"
       }
     ],
     "show": [
       {
         "rank": 1,
-        "id": 51083774,
-        "title": "Show HN: Clangwerk – Ultrafast compiling patch for Clang",
-        "url": "https://github.com/bonninr/clangwerk",
-        "discussion_url": "https://news.ycombinator.com/item?id=51083774",
-        "site": "github.com",
-        "points": 2,
+        "id": 51055323,
+        "title": "Show HN: Outfit – Portable Ruby for Computers and Smartphones",
+        "url": "https://kerrick.blog/articles/2026/outfit-portable-ruby-for-computers-smartphones/",
+        "discussion_url": "https://news.ycombinator.com/item?id=51055323",
+        "site": "kerrick.blog",
+        "points": 5,
         "comments": 0,
-        "author": "temporal_123",
-        "age": "39m ago"
+        "author": "Kerrick",
+        "age": "2d ago"
       },
       {
         "rank": 2,
-        "id": 51083628,
-        "title": "Show HN: Apricus – A new open-source browser engine",
-        "url": "https://github.com/hey-arofia/apricus-engine",
-        "discussion_url": "https://news.ycombinator.com/item?id=51083628",
-        "site": "github.com",
-        "points": 3,
-        "comments": 0,
-        "author": "atlaswithaheart",
-        "age": "51m ago"
-      },
-      {
-        "rank": 3,
-        "id": 51081274,
-        "title": "Show HN: Multiplayer ADE for Teams Alignment",
-        "url": "https://chord.xerus.ai",
-        "discussion_url": "https://news.ycombinator.com/item?id=51081274",
-        "site": "chord.xerus.ai",
-        "points": 13,
-        "comments": 3,
-        "author": "raghav0610",
-        "age": "5h ago"
-      },
-      {
-        "rank": 4,
-        "id": 51081954,
-        "title": "Show HN: Build Full-Stack Web Apps with a Systems Language – Ziex v0.2.0",
-        "url": "https://github.com/ziex-dev/ziex/releases/tag/v0.2.0",
-        "discussion_url": "https://news.ycombinator.com/item?id=51081954",
+        "id": 51088681,
+        "title": "Show HN: Dines - A formally verified recursive DNS resolver",
+        "url": "https://github.com/MathieuBordere/dines",
+        "discussion_url": "https://news.ycombinator.com/item?id=51088681",
         "site": "github.com",
         "points": 2,
         "comments": 0,
-        "author": "nurulhudaapon",
-        "age": "4h ago"
+        "author": "letmetweakit",
+        "age": "56m ago"
+      },
+      {
+        "rank": 3,
+        "id": 51086939,
+        "title": "Show HN: Rewind – iPhone app that turns your photos into films, stories and maps",
+        "url": "https://apps.apple.com/us/app/rewind-film/id6828028461",
+        "discussion_url": "https://news.ycombinator.com/item?id=51086939",
+        "site": "apps.apple.com",
+        "points": 2,
+        "comments": 2,
+        "author": "jbyoung12",
+        "age": "2h ago"
+      },
+      {
+        "rank": 4,
+        "id": 51086892,
+        "title": "Show HN: Vim.ttf, Vim in a font, because why not",
+        "url": "https://skorokithakis.github.io/vim.ttf/",
+        "discussion_url": "https://news.ycombinator.com/item?id=51086892",
+        "site": "skorokithakis.github.io",
+        "points": 7,
+        "comments": 0,
+        "author": "stavros",
+        "age": "3h ago"
       },
       {
         "rank": 5,
-        "id": 51081372,
-        "title": "Show HN: YearBingo – Time-locked 2027 bingo with server midnight reveal",
-        "url": "https://yearbingo.app/",
-        "discussion_url": "https://news.ycombinator.com/item?id=51081372",
-        "site": "yearbingo.app",
-        "points": 3,
+        "id": 51085264,
+        "title": "Show HN: Poldrix – Self-hosted open-source data platform (AGPL-3.0)",
+        "url": "https://github.com/poldrix-org/poldrix",
+        "discussion_url": "https://news.ycombinator.com/item?id=51085264",
+        "site": "github.com",
+        "points": 4,
         "comments": 0,
-        "author": "wanyao0128",
+        "author": "poldrix-org",
         "age": "5h ago"
       }
     ]
