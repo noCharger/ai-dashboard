@@ -1,14 +1,14 @@
 {
-  "generated": "2027-01-01T02:18:17Z",
+  "generated": "2027-01-01T10:26:09Z",
   "models": {
     "trending": [
       {
         "rank": 1,
         "name": "TelegramMessenger/TinyASR",
         "org": "TelegramMessenger",
-        "trending_score": 3073,
+        "trending_score": 3177,
         "downloads": 0,
-        "likes": 3750,
+        "likes": 3882,
         "url": "https://huggingface.co/TelegramMessenger/TinyASR",
         "tags": [
           "tinyasr",
@@ -23,9 +23,9 @@
         "rank": 2,
         "name": "openbmb/MiniCPM-o-5_5",
         "org": "openbmb",
-        "trending_score": 802,
+        "trending_score": 833,
         "downloads": 3182,
-        "likes": 957,
+        "likes": 993,
         "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
         "tags": [
           "transformers",
@@ -40,9 +40,9 @@
         "rank": 3,
         "name": "Qwen/Qwen4-35B-A3B",
         "org": "Qwen",
-        "trending_score": 594,
+        "trending_score": 604,
         "downloads": 639930,
-        "likes": 12687,
+        "likes": 12727,
         "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
         "tags": [
           "transformers",
@@ -55,28 +55,11 @@
       },
       {
         "rank": 4,
-        "name": "FermionResearch/Neutrino-2",
-        "org": "FermionResearch",
-        "trending_score": 563,
-        "downloads": 21384,
-        "likes": 1243,
-        "url": "https://huggingface.co/FermionResearch/Neutrino-2",
-        "tags": [
-          "neutrino2",
-          "neutrino-2",
-          "fermion-research",
-          "reasoning",
-          "looped"
-        ],
-        "rank_change": null
-      },
-      {
-        "rank": 5,
         "name": "sand-ai/MAGI-2",
         "org": "sand-ai",
-        "trending_score": 543,
+        "trending_score": 552,
         "downloads": 1919,
-        "likes": 686,
+        "likes": 698,
         "url": "https://huggingface.co/sand-ai/MAGI-2",
         "tags": [
           "magi-2",
@@ -84,6 +67,23 @@
           "video-generation",
           "audio-generation",
           "text-to-video"
+        ],
+        "rank_change": null
+      },
+      {
+        "rank": 5,
+        "name": "FermionResearch/Neutrino-2",
+        "org": "FermionResearch",
+        "trending_score": 525,
+        "downloads": 21384,
+        "likes": 1256,
+        "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+        "tags": [
+          "neutrino2",
+          "neutrino-2",
+          "fermion-research",
+          "reasoning",
+          "looped"
         ],
         "rank_change": null
       }
@@ -308,103 +308,103 @@
     "daily": [
       {
         "rank": 1,
-        "name": "0x0funky/agent-sprite-forge",
-        "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-        "url": "https://github.com/0x0funky/agent-sprite-forge",
-        "stars": 15992,
-        "stars_delta": 1260,
-        "language": "Python",
-        "language_color": "#3572A5"
+        "name": "physicsdolphin/nv-uefi-unlocker",
+        "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-",
+        "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+        "stars": 8293,
+        "stars_delta": 1774,
+        "language": "Rust",
+        "language_color": "#dea584"
       },
       {
         "rank": 2,
         "name": "mattpocock/skills",
         "description": "Skills for Real Engineers. Straight from my .agents directory.",
         "url": "https://github.com/mattpocock/skills",
-        "stars": 363643,
+        "stars": 363992,
         "stars_delta": 1489,
         "language": "Shell",
         "language_color": "#89e051"
       },
       {
         "rank": 3,
-        "name": "KeygraphHQ/shannon",
-        "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-        "url": "https://github.com/KeygraphHQ/shannon",
-        "stars": 56024,
-        "stars_delta": 207,
+        "name": "firecrawl/firecrawl",
+        "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+        "url": "https://github.com/firecrawl/firecrawl",
+        "stars": 227702,
+        "stars_delta": 1189,
         "language": "TypeScript",
         "language_color": "#3178c6"
       },
       {
         "rank": 4,
-        "name": "opendatalab/MinerU",
-        "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-        "url": "https://github.com/opendatalab/MinerU",
-        "stars": 90623,
-        "stars_delta": 968,
-        "language": "Python",
-        "language_color": "#3572A5"
+        "name": "t8y2/motty",
+        "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+        "url": "https://github.com/t8y2/motty",
+        "stars": 6551,
+        "stars_delta": 271,
+        "language": "Go",
+        "language_color": "#00ADD8"
       },
       {
         "rank": 5,
-        "name": "soxoj/maigret",
-        "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
-        "url": "https://github.com/soxoj/maigret",
-        "stars": 42988,
-        "stars_delta": 152,
-        "language": "Python",
-        "language_color": "#3572A5"
+        "name": "AlexsJones/llmfit",
+        "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+        "url": "https://github.com/AlexsJones/llmfit",
+        "stars": 42257,
+        "stars_delta": 37,
+        "language": "Rust",
+        "language_color": "#dea584"
       }
     ],
     "weekly": [
       {
         "rank": 1,
-        "name": "Thysrael/Horizon",
-        "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-        "url": "https://github.com/Thysrael/Horizon",
-        "stars": 24987,
-        "stars_delta": 8402,
-        "language": "Python",
-        "language_color": "#3572A5"
-      },
-      {
-        "rank": 2,
         "name": "0x0funky/agent-sprite-forge",
         "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
         "url": "https://github.com/0x0funky/agent-sprite-forge",
-        "stars": 15992,
+        "stars": 16326,
         "stars_delta": 8531,
         "language": "Python",
         "language_color": "#3572A5"
       },
       {
-        "rank": 3,
-        "name": "kalil0321/reverse-api-engineer",
-        "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-        "url": "https://github.com/kalil0321/reverse-api-engineer",
-        "stars": 17379,
-        "stars_delta": 7424,
+        "rank": 2,
+        "name": "Thysrael/Horizon",
+        "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+        "url": "https://github.com/Thysrael/Horizon",
+        "stars": 25096,
+        "stars_delta": 8402,
         "language": "Python",
         "language_color": "#3572A5"
       },
       {
-        "rank": 4,
+        "rank": 3,
         "name": "opendatalab/MinerU",
         "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
         "url": "https://github.com/opendatalab/MinerU",
-        "stars": 90623,
+        "stars": 90844,
         "stars_delta": 4706,
         "language": "Python",
         "language_color": "#3572A5"
       },
       {
+        "rank": 4,
+        "name": "kalil0321/reverse-api-engineer",
+        "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+        "url": "https://github.com/kalil0321/reverse-api-engineer",
+        "stars": 17682,
+        "stars_delta": 7424,
+        "language": "Python",
+        "language_color": "#3572A5"
+      },
+      {
         "rank": 5,
-        "name": "Panniantong/Agent-Reach",
-        "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-        "url": "https://github.com/Panniantong/Agent-Reach",
-        "stars": 131795,
-        "stars_delta": 8475,
+        "name": "BitterSecurity/Decepticon",
+        "description": "Autonomous Hacking Agent for Red Team",
+        "url": "https://github.com/BitterSecurity/Decepticon",
+        "stars": 33470,
+        "stars_delta": 9499,
         "language": "Python",
         "language_color": "#3572A5"
       }
@@ -415,37 +415,37 @@
         "name": "BitterSecurity/Decepticon",
         "description": "Autonomous Hacking Agent for Red Team",
         "url": "https://github.com/BitterSecurity/Decepticon",
-        "stars": 33231,
+        "stars": 33473,
         "stars_delta": 26025,
         "language": "Python",
         "language_color": "#3572A5"
       },
       {
         "rank": 2,
-        "name": "jesdga95/basalt",
-        "description": "Local inference engine optimized for NVIDIA Blackwell",
-        "url": "https://github.com/jesdga95/basalt",
-        "stars": 11455,
-        "stars_delta": 8937,
-        "language": "C++",
-        "language_color": "#f34b7d"
-      },
-      {
-        "rank": 3,
         "name": "Leonxlnx/cinetic",
         "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
         "url": "https://github.com/Leonxlnx/cinetic",
-        "stars": 16978,
+        "stars": 17118,
         "stars_delta": 15206,
         "language": "TypeScript",
         "language_color": "#3178c6"
+      },
+      {
+        "rank": 3,
+        "name": "jesdga95/basalt",
+        "description": "Local inference engine optimized for NVIDIA Blackwell",
+        "url": "https://github.com/jesdga95/basalt",
+        "stars": 11520,
+        "stars_delta": 8937,
+        "language": "C++",
+        "language_color": "#f34b7d"
       },
       {
         "rank": 4,
         "name": "0x0funky/agent-sprite-forge",
         "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
         "url": "https://github.com/0x0funky/agent-sprite-forge",
-        "stars": 15994,
+        "stars": 16327,
         "stars_delta": 9413,
         "language": "Python",
         "language_color": "#3572A5"
@@ -455,7 +455,7 @@
         "name": "langbot-app/LangBot",
         "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Int",
         "url": "https://github.com/langbot-app/LangBot",
-        "stars": 28301,
+        "stars": 28359,
         "stars_delta": 9119,
         "language": "Python",
         "language_color": "#3572A5"
@@ -553,6 +553,21 @@
       },
       {
         "rank": 3,
+        "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
+        "authors": [
+          "Yuhan Guo",
+          "Pengfei Wang",
+          "Qiankun Shi"
+        ],
+        "url": "https://huggingface.co/papers/2612.48821",
+        "categories": [],
+        "upvotes": 52,
+        "published": "2026-12-29",
+        "github_repo": "https://github.com/Accio-org/SkyCUA",
+        "github_stars": 358
+      },
+      {
+        "rank": 4,
         "title": "Nanolize Code with Agents",
         "authors": [
           "Yukang Chen",
@@ -564,10 +579,10 @@
         "upvotes": 33,
         "published": "2026-12-06",
         "github_repo": "https://github.com/NVlabs/nanolize",
-        "github_stars": 4733
+        "github_stars": 4765
       },
       {
-        "rank": 4,
+        "rank": 5,
         "title": "Harness^2: Recursive Agent Harnessing for an Open World",
         "authors": [
           "Ruiyao Xu",
@@ -579,104 +594,84 @@
         "upvotes": 85,
         "published": "2026-10-08",
         "github_repo": "https://github.com/google-research/harness2",
-        "github_stars": 34383
-      },
-      {
-        "rank": 5,
-        "title": "Marlin: Recurrent KV Memory for Looped Language Models",
-        "authors": [
-          "Konstantinos Sarantinos",
-          "Gregory Sarantinos"
-        ],
-        "url": "https://huggingface.co/papers/2612.39723",
-        "categories": [],
-        "upvotes": 1,
-        "published": "2026-12-22",
-        "github_repo": "https://github.com/simeronAI/marlin",
-        "github_stars": 446
+        "github_stars": 34429
       }
     ],
     "arxiv_recent": [
       {
         "rank": 1,
-        "title": "Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks",
+        "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
         "authors": [
-          "Jhojan Asdrubal Orozco Mompotes",
-          "Andres Felipe Muñoz Prado",
-          "Daniela Andrea Diaz Medina"
+          "Samarth Raina",
+          "Vidhi Bhutani",
+          "Raj Milind Taware"
         ],
-        "url": "https://arxiv.org/abs/2612.49141",
+        "url": "https://arxiv.org/abs/2612.51184",
         "categories": [
           "cs.AI",
-          "cs.CV",
-          "cs.NI",
-          "eess.IV"
+          "cs.CL"
         ],
         "upvotes": null,
-        "published": "2026-12-31"
+        "published": "2027-01-01"
       },
       {
         "rank": 2,
-        "title": "Understanding Hidden-State Structure for Latent Communication in Multi-Agent LLMs",
+        "title": "Same Procedure, Different Rules: Continuous Error-Driven Adaptation Across Contexts",
         "authors": [
-          "Weibo Li",
-          "Xiyang Hu"
+          "Haozheng Du",
+          "Emily Lu",
+          "Hangfeng He"
         ],
-        "url": "https://arxiv.org/abs/2612.49102",
-        "categories": [
-          "cs.AI",
-          "cs.CL",
-          "cs.MA"
-        ],
-        "upvotes": null,
-        "published": "2026-12-31"
-      },
-      {
-        "rank": 3,
-        "title": "Generic Identification in Tree-Shaped Structural Causal Models: A Complete Graphical Criterion",
-        "authors": [
-          "Benito van der Zander"
-        ],
-        "url": "https://arxiv.org/abs/2612.49087",
-        "categories": [
-          "cs.AI",
-          "cs.DS"
-        ],
-        "upvotes": null,
-        "published": "2026-12-31"
-      },
-      {
-        "rank": 4,
-        "title": "Return to the Rules: Black-Box LLMs Synthesizing Self-Evolving White-Box Decision Strategies on AI-Esport Bench",
-        "authors": [
-          "Chuyu Ma",
-          "Shangzhe Ning",
-          "Weiyu Ma"
-        ],
-        "url": "https://arxiv.org/abs/2612.49047",
+        "url": "https://arxiv.org/abs/2612.51092",
         "categories": [
           "cs.AI"
         ],
         "upvotes": null,
-        "published": "2026-12-31"
+        "published": "2027-01-01"
+      },
+      {
+        "rank": 3,
+        "title": "Retrieve, Expand, Decide: A Modular Design Framework for Long-Term Memory Access",
+        "authors": [
+          "Achira Lin",
+          "Chao Zhang"
+        ],
+        "url": "https://arxiv.org/abs/2612.51072",
+        "categories": [
+          "cs.AI"
+        ],
+        "upvotes": null,
+        "published": "2027-01-01"
+      },
+      {
+        "rank": 4,
+        "title": "Evolving Physics Simulators via Next-Frame Prediction with Agent Swarms",
+        "authors": [
+          "Lunjun Zhang",
+          "Jimmy Ba"
+        ],
+        "url": "https://arxiv.org/abs/2612.51061",
+        "categories": [
+          "cs.AI"
+        ],
+        "upvotes": null,
+        "published": "2027-01-01"
       },
       {
         "rank": 5,
-        "title": "Recalibrated Routing for LLM Judges: Optimizing Classification Metrics On A Budget",
+        "title": "Fighting Goodhart's Law: Measuring Generalization Surprise in AI",
         "authors": [
-          "Viet Vu",
-          "Lihua Lei",
-          "Zhenyu Zhao"
+          "Lexin Zhou",
+          "Michel Liao",
+          "Ruiyu Wang"
         ],
-        "url": "https://arxiv.org/abs/2612.49041",
+        "url": "https://arxiv.org/abs/2612.51058",
         "categories": [
           "cs.AI",
-          "cs.LG",
-          "stat.ME",
-          "stat.ML"
+          "cs.LG"
         ],
         "upvotes": null,
-        "published": "2026-12-31"
+        "published": "2027-01-01"
       }
     ]
   },
@@ -684,187 +679,187 @@
     "top": [
       {
         "rank": 1,
+        "id": 51143884,
+        "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+        "url": "https://github.com/openai/codex/issues/71902",
+        "discussion_url": "https://news.ycombinator.com/item?id=51143884",
+        "site": "github.com",
+        "points": 299,
+        "comments": 69,
+        "author": "aiunpacks",
+        "age": "3h ago"
+      },
+      {
+        "rank": 2,
+        "id": 51137492,
+        "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+        "url": "https://thelastshelf.org/",
+        "discussion_url": "https://news.ycombinator.com/item?id=51137492",
+        "site": "thelastshelf.org",
+        "points": 527,
+        "comments": 102,
+        "author": "rzk",
+        "age": "15h ago"
+      },
+      {
+        "rank": 3,
+        "id": 51143406,
+        "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+        "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+        "discussion_url": "https://news.ycombinator.com/item?id=51143406",
+        "site": "floodlightnews.org",
+        "points": 169,
+        "comments": 42,
+        "author": "Jimmc414",
+        "age": "4h ago"
+      },
+      {
+        "rank": 4,
         "id": 51136885,
         "title": "River-1-Base: 2.66T-parameter open-weight model",
         "url": "https://river.ai/river-1-base",
         "discussion_url": "https://news.ycombinator.com/item?id=51136885",
         "site": "river.ai",
-        "points": 593,
-        "comments": 144,
+        "points": 868,
+        "comments": 219,
         "author": "jasondavies",
-        "age": "7h ago"
-      },
-      {
-        "rank": 2,
-        "id": 51140369,
-        "title": "What Do People Do All Day?",
-        "url": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
-        "discussion_url": "https://news.ycombinator.com/item?id=51140369",
-        "site": "bcantrill.dtrace.org",
-        "points": 184,
-        "comments": 130,
-        "author": "todsacerdoti",
-        "age": "2h ago"
-      },
-      {
-        "rank": 3,
-        "id": 51134890,
-        "title": "Claude Sift Beacon Evidence",
-        "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-        "discussion_url": "https://news.ycombinator.com/item?id=51134890",
-        "site": "github.com",
-        "points": 672,
-        "comments": 534,
-        "author": "saaaaaam",
-        "age": "9h ago"
-      },
-      {
-        "rank": 4,
-        "id": 51140829,
-        "title": "The $25B Eigenvector [pdf]",
-        "url": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
-        "discussion_url": "https://news.ycombinator.com/item?id=51140829",
-        "site": "rose-hulman.edu",
-        "points": 41,
-        "comments": 12,
-        "author": "jxmorris12",
-        "age": "1h ago"
+        "age": "15h ago"
       },
       {
         "rank": 5,
-        "id": 51139671,
-        "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
-        "url": "https://news.ycombinator.com/item?id=51139671",
-        "discussion_url": "https://news.ycombinator.com/item?id=51139671",
-        "site": "news.ycombinator.com",
-        "points": 276,
-        "comments": 182,
-        "author": "matt3210",
-        "age": "3h ago"
+        "id": 51144190,
+        "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+        "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+        "discussion_url": "https://news.ycombinator.com/item?id=51144190",
+        "site": "aaddrick.com",
+        "points": 49,
+        "comments": 13,
+        "author": "felineflock",
+        "age": "2h ago"
       }
     ],
     "ask": [
       {
         "rank": 1,
         "id": 51139671,
-        "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+        "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
         "url": "https://news.ycombinator.com/item?id=51139671",
         "discussion_url": "https://news.ycombinator.com/item?id=51139671",
         "site": "news.ycombinator.com",
-        "points": 276,
-        "comments": 182,
+        "points": 617,
+        "comments": 450,
         "author": "matt3210",
-        "age": "3h ago"
+        "age": "11h ago"
       },
       {
         "rank": 2,
         "id": 51139409,
-        "title": "Ask HN: Good Alternatives to Claude?",
+        "title": "Ask HN: Good alternatives to Claude?",
         "url": "https://news.ycombinator.com/item?id=51139409",
         "discussion_url": "https://news.ycombinator.com/item?id=51139409",
         "site": "news.ycombinator.com",
-        "points": 147,
-        "comments": 99,
+        "points": 362,
+        "comments": 211,
         "author": "Michelangelo11",
-        "age": "4h ago"
+        "age": "12h ago"
       },
       {
         "rank": 3,
+        "id": 51142125,
+        "title": "Tell HN: Today I have some hope about programming",
+        "url": "https://news.ycombinator.com/item?id=51142125",
+        "discussion_url": "https://news.ycombinator.com/item?id=51142125",
+        "site": "news.ycombinator.com",
+        "points": 126,
+        "comments": 57,
+        "author": "hashmap",
+        "age": "7h ago"
+      },
+      {
+        "rank": 4,
+        "id": 51144935,
+        "title": "Ask HN: What hidden gems did you ship in 2026?",
+        "url": "https://news.ycombinator.com/item?id=51144935",
+        "discussion_url": "https://news.ycombinator.com/item?id=51144935",
+        "site": "news.ycombinator.com",
+        "points": 2,
+        "comments": 0,
+        "author": "philbo",
+        "age": "17m ago"
+      },
+      {
+        "rank": 5,
         "id": 51140488,
         "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
         "url": "https://news.ycombinator.com/item?id=51140488",
         "discussion_url": "https://news.ycombinator.com/item?id=51140488",
         "site": "news.ycombinator.com",
-        "points": 69,
-        "comments": 81,
+        "points": 135,
+        "comments": 128,
         "author": "george_max",
-        "age": "2h ago"
-      },
-      {
-        "rank": 4,
-        "id": 51130763,
-        "title": "Tell HN: Happy New Year",
-        "url": "https://news.ycombinator.com/item?id=51130763",
-        "discussion_url": "https://news.ycombinator.com/item?id=51130763",
-        "site": "news.ycombinator.com",
-        "points": 727,
-        "comments": 250,
-        "author": "pranshuchittora",
-        "age": "16h ago"
-      },
-      {
-        "rank": 5,
-        "id": 51140704,
-        "title": "40k ChatGPT credits vanished eight hours before the end of 2026",
-        "url": "https://news.ycombinator.com/item?id=51140704",
-        "discussion_url": "https://news.ycombinator.com/item?id=51140704",
-        "site": "news.ycombinator.com",
-        "points": 10,
-        "comments": 7,
-        "author": "burnrate",
-        "age": "1h ago"
+        "age": "10h ago"
       }
     ],
     "show": [
       {
         "rank": 1,
-        "id": 51141609,
-        "title": "Show HN: Convert raster images to editable SVGs in the browser – VectorRabbit",
-        "url": "https://off-by-some.github.io/VectorRabbit/",
-        "discussion_url": "https://news.ycombinator.com/item?id=51141609",
-        "site": "off-by-some.github.io",
-        "points": 4,
-        "comments": 0,
-        "author": "off-by-some",
-        "age": "29m ago"
+        "id": 51143447,
+        "title": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
+        "url": "https://henrygetz.github.io/PhotoBomb3D/",
+        "discussion_url": "https://news.ycombinator.com/item?id=51143447",
+        "site": "henrygetz.github.io",
+        "points": 33,
+        "comments": 1,
+        "author": "photofold3d",
+        "age": "4h ago"
       },
       {
         "rank": 2,
-        "id": 51141439,
-        "title": "Show HN: Creating lean proofs for more minor theories with public agents",
-        "url": "https://github.com/rubberduckmaths/octonary-cubic",
-        "discussion_url": "https://news.ycombinator.com/item?id=51141439",
-        "site": "github.com",
-        "points": 2,
-        "comments": 0,
-        "author": "AnotherGoodName",
-        "age": "45m ago"
-      },
-      {
-        "rank": 3,
         "id": 51129845,
         "title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
         "url": "https://github.com/sunmodza/picgrep",
         "discussion_url": "https://news.ycombinator.com/item?id=51129845",
         "site": "github.com",
-        "points": 208,
-        "comments": 40,
+        "points": 213,
+        "comments": 42,
         "author": "sunmodza",
-        "age": "18h ago"
+        "age": "1d ago"
+      },
+      {
+        "rank": 3,
+        "id": 51141609,
+        "title": "Show HN: Convert raster images to editable SVGs in the browser – VectorRabbit",
+        "url": "https://off-by-some.github.io/VectorRabbit/",
+        "discussion_url": "https://news.ycombinator.com/item?id=51141609",
+        "site": "off-by-some.github.io",
+        "points": 16,
+        "comments": 1,
+        "author": "off-by-some",
+        "age": "8h ago"
       },
       {
         "rank": 4,
-        "id": 51141279,
-        "title": "Show HN: Voxel Viewer – Inspect 3D prints and sliced G-code as voxels in browser",
-        "url": "https://stephenwil.github.io/voxel-viewer/?demo=gcode",
-        "discussion_url": "https://news.ycombinator.com/item?id=51141279",
-        "site": "stephenwil.github.io",
-        "points": 3,
+        "id": 51144177,
+        "title": "Show HN: Airmill – A game that you play with your heart",
+        "url": "https://airmill.fit/",
+        "discussion_url": "https://news.ycombinator.com/item?id=51144177",
+        "site": "airmill.fit",
+        "points": 4,
         "comments": 1,
-        "author": "stephenwil",
-        "age": "1h ago"
+        "author": "sudmishra",
+        "age": "2h ago"
       },
       {
         "rank": 5,
-        "id": 51141164,
-        "title": "Show HN: AI still sucks at editing long form. We Fixed that",
-        "url": "https://www.autoeditor.app/",
-        "discussion_url": "https://news.ycombinator.com/item?id=51141164",
-        "site": "autoeditor.app",
+        "id": 51144107,
+        "title": "Show HN: Tinyasr.io – Local browser transcription (28–38 MiB WASM packs)",
+        "url": "https://tinyasr.io/",
+        "discussion_url": "https://news.ycombinator.com/item?id=51144107",
+        "site": "tinyasr.io",
         "points": 3,
-        "comments": 0,
-        "author": "Quise2003",
-        "age": "1h ago"
+        "comments": 1,
+        "author": "kevin7yi",
+        "age": "2h ago"
       }
     ]
   }
